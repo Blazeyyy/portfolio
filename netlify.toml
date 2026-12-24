@@ -1,0 +1,14 @@
+# Netlify must build the Vite app and publish dist/.
+# Without this, Netlify serves the raw source (index.html -> /src/main.tsx),
+# which the browser can't run, so the site shows a blank white page.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
