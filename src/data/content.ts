@@ -6,7 +6,7 @@
 export const profile = {
   name: 'Adith Krishna',
   title: 'Azure Data Engineer',
-  company: 'LTI Mindtree',
+  company: 'LTIMindtree',
   location: 'Bengaluru, India',
   email: 'adithkrishna59955@gmail.com',
   linkedin: 'https://www.linkedin.com/in/adith-krishna',
@@ -15,9 +15,9 @@ export const profile = {
   resumeUrl: '/Adith_Krishna_Data_Engineer_Resume.pdf',
   resumeFileName: 'Adith_Krishna_Data_Engineer_Resume.pdf',
   summary:
-    'Data Engineer with 2.5+ years at LTI Mindtree, building, migrating and running production data pipelines on Microsoft Azure for Microsoft and a leading German airline.',
+    'Data Engineer with 2.5+ years building and supporting production Azure data platforms at LTIMindtree.',
   intro:
-    'I keep Spark pipelines reliable in production: PySpark, Spark on AKS, Azure Data Factory, Microsoft Fabric and Synapse.',
+    "I support 40+ Spark pipelines on Kubernetes (AKS) behind a leading German airline group's fare pricing platform, and have built 25+ ETL/ELT pipelines with Azure Data Factory, Microsoft Fabric and PySpark.",
 }
 
 export const navItems = [
@@ -29,10 +29,10 @@ export const navItems = [
 ]
 
 export const heroStats = [
-  { value: '2.5+', label: 'Years in production data engineering' },
   { value: '40+', label: 'Spark pipelines supported on AKS' },
-  { value: '1,000+', label: 'Airline markets priced daily' },
-  { value: '1 hr', label: 'Cut from a 7-hour pipeline run' },
+  { value: '25+', label: 'ETL/ELT pipelines built' },
+  { value: '14%', label: 'Faster slowest pipeline after Spark tuning' },
+  { value: '35%', label: 'Faster daily refresh with incremental loads' },
 ]
 
 export const heroTech = ['Azure Data Factory', 'PySpark', 'Spark on AKS', 'Microsoft Fabric', 'ADLS Gen2', 'Synapse Analytics']
@@ -53,79 +53,78 @@ export type CaseStudy = {
 export const caseStudies: CaseStudy[] = [
   {
     id: 'airline',
-    client: 'Leading German airline',
-    name: 'Airline Revenue Management Platform',
-    period: "Mar '26 – Present",
-    tag: 'Revenue management · Spark on AKS',
+    client: 'Leading German airline group',
+    name: 'Revenue Management Platform',
+    period: 'Mar 2026 – Present',
+    tag: 'Fare pricing · Spark on AKS',
     summary:
-      'Azure platform that calculates price-elasticity curves and buy-down adjusted fares for 1,000+ markets across the airline group, every day, from a landscape of dependent Spark jobs.',
-    highlight: { value: '7h → 6h', label: 'Pipeline run time after Spark tuning' },
+      'Spark platform on AKS that computes price elasticity curves and buy-down adjusted fares for 1,000+ markets across the airline group.',
+    highlight: { value: '7h → 6h', label: 'Slowest fare pipeline, after Spark tuning' },
     architecture: [
       { label: 'Azure Data Factory', sub: 'Scheduling' },
       { label: 'Spark on AKS', sub: 'Scala / PySpark' },
       { label: 'ADLS Gen2 · Cosmos DB', sub: 'Source-to-target stores' },
-      { label: 'Downstream jobs', sub: 'Dependent pipelines' },
+      { label: 'Downstream pricing', sub: 'Dependent runs' },
     ],
     stack: ['Spark (Scala/PySpark)', 'AKS', 'Azure Data Factory', 'ADLS Gen2', 'Cosmos DB', 'Azure DevOps', 'Azure Monitor', 'KQL'],
     work: [
       {
         lead: 'Operate at scale',
-        text: 'Maintain and support 40+ scheduled production and non-production Spark pipelines, with 20+ jobs running concurrently, across ingestion, data provisioning, segmentation and fare extraction.',
+        text: 'Support 40+ scheduled Spark pipelines (Scala and PySpark) in production and lower environments, with 20+ jobs running concurrently across ingestion, data provisioning, segmentation and fare extraction.',
       },
       {
-        lead: 'Spark tuning',
-        text: 'Tuned driver and executor resources and spark-submit settings for long-running jobs, cutting a 7-hour pipeline run by 1 hour (~14%).',
+        lead: 'Performance tuning',
+        text: 'Cut the slowest fare pipeline from 7 to 6 hours (14%) by profiling Spark stages and resizing executor memory, cores and shuffle partitions, giving downstream pricing runs an extra hour of buffer.',
       },
       {
-        lead: 'Cloud migration',
-        text: 'Migrate core platform modules to a new airline tenant by reconfiguring spark-submit parameters, ADLS Gen2 containers and output paths, then validate the end-to-end data flow in UAT.',
+        lead: 'Failure recovery',
+        text: 'Diagnose and recover 15 to 20 failed jobs a month with kubectl and KQL (schema mismatches, missing partitions, executor OOM, Cosmos DB RU throttling) without breaking downstream dependencies.',
       },
       {
         lead: 'Root-cause analysis',
-        text: 'Found the root cause of a recurring Scala writer-job failure through code-level analysis, tracing it to the ADLS Gen2 temp-folder rename after compute and narrowing the fix to the write/commit stage.',
+        text: 'Traced a Scala writer job that failed 2 to 3 times a week to the ADLS Gen2 temp folder rename after compute, isolating the fix to the write and commit stage.',
       },
       {
-        lead: 'Failure diagnosis',
-        text: 'Investigate Spark job failures on AKS with kubectl and KQL on Log Analytics: schema errors, missing input partitions, executor out-of-memory and Cosmos DB RU throttling.',
+        lead: 'Zero-downtime migration',
+        text: 'Migrated the Top O&D and Segmentation modules to a new airline tenant by reconfiguring spark-submit parameters, ADLS Gen2 containers and output paths, then validated the full data flow in UAT.',
       },
       {
-        lead: 'Runbooks & incidents',
-        text: 'Co-authored the platform Operations Handbooks and own incident follow-through: verify downstream delivery, share status and root cause, and escalate platform issues.',
+        lead: 'Operations handbooks',
+        text: 'Co-authored the handbooks for all 40+ pipelines (data flows, source-to-target mappings, failure playbooks), cutting onboarding for new team members from 3 weeks to 1.',
       },
     ],
   },
   {
     id: 'mslearn',
     client: 'Microsoft',
-    name: 'Microsoft Learn Analytics',
-    period: "May '24 – Feb '26",
+    name: 'Microsoft Learn (Skilling Track)',
+    period: 'May 2024 – Feb 2026',
     tag: 'Enterprise analytics · Azure ETL/ELT',
-    summary:
-      "Analytics for Microsoft Learn's global learning and certification data, built on curated, validated layers in ADLS Gen2.",
-    highlight: { value: 'ETL/ELT', label: 'End-to-end pipelines in ADF and Fabric' },
+    summary: "Analytics pipelines for Microsoft Learn's global learning and certification data.",
+    highlight: { value: '~40 GB', label: 'Learning and certification data moved a day' },
     architecture: [
       { label: 'Source data', sub: 'Learning & certification' },
       { label: 'ADF / Fabric', sub: 'ETL/ELT pipelines' },
       { label: 'PySpark + Synapse SQL', sub: 'Transform & validate' },
-      { label: 'ADLS Gen2', sub: 'Curated layers' },
+      { label: 'ADLS Gen2 → Power BI', sub: 'Curated layers & reports' },
     ],
-    stack: ['Azure Data Factory', 'Microsoft Fabric', 'Azure Synapse Analytics', 'ADLS Gen2', 'PySpark', 'SQL'],
+    stack: ['Azure Data Factory', 'Microsoft Fabric', 'Azure Synapse Analytics', 'ADLS Gen2', 'PySpark', 'SQL', 'Power BI'],
     work: [
       {
         lead: 'Pipelines',
-        text: 'Built and maintained end-to-end ETL/ELT pipelines in Azure Data Factory and Microsoft Fabric, loading learning and certification data into curated ADLS Gen2 layers for reporting.',
+        text: 'Built and maintained 25+ ETL/ELT pipelines in Azure Data Factory and Microsoft Fabric, moving about 40 GB of learning and certification data a day into curated ADLS Gen2 layers.',
       },
       {
-        lead: 'Transformations',
-        text: 'Wrote PySpark transformations and tuned Synapse SQL for cleansing, schema standardization, joins, aggregations and incremental loads.',
+        lead: 'Incremental loads',
+        text: 'Wrote PySpark transformations and tuned Synapse SQL for cleansing, joins and aggregations, and switched key tables from full to incremental loads, cutting daily refresh time by 35%.',
       },
       {
         lead: 'Data quality',
-        text: 'Implemented data-quality checks (nulls, duplicates, schema and reconciliation) to stop bad records from reaching downstream reports.',
+        text: 'Added data quality checks (nulls, duplicates, schema drift, source-to-target reconciliation) across 30+ source tables, reducing data issues raised by report owners by 60%.',
       },
       {
         lead: 'Reliability',
-        text: 'Worked with product, analytics and platform teams to resolve pipeline failures and keep business-critical reports accurate and on schedule.',
+        text: 'Partnered with analytics teams to fix pipeline failures and keep 12 critical Power BI reports on time.',
       },
     ],
   },
@@ -133,18 +132,18 @@ export const caseStudies: CaseStudy[] = [
 
 export const experience = {
   role: 'Data Engineer',
-  company: 'LTI Mindtree',
-  location: 'Bengaluru',
-  period: "May '24 – Present",
+  company: 'LTIMindtree',
+  location: 'Bengaluru, India',
+  period: 'May 2024 – Present',
   engagements: [
-    { client: 'Leading German airline', project: 'Airline Revenue Management Platform', period: "Mar '26 – Present", link: '#airline' },
-    { client: 'Microsoft', project: 'Microsoft Learn (Skilling Track)', period: "May '24 – Feb '26", link: '#mslearn' },
+    { client: 'Leading German airline group', project: 'Revenue Management Platform', period: 'Mar 2026 – Present', link: '#airline' },
+    { client: 'Microsoft', project: 'Microsoft Learn (Skilling Track)', period: 'May 2024 – Feb 2026', link: '#mslearn' },
   ],
 }
 
 export const awards = [
-  { name: 'Highest Performer Award', issuer: 'LTI Mindtree', year: '2026' },
-  { name: 'Rapid Delivery Recognition', issuer: 'LTI Mindtree', year: '2025' },
+  { name: 'Highest Performer Award', issuer: 'LTIMindtree', year: '2026' },
+  { name: 'Rapid Delivery Recognition', issuer: 'LTIMindtree', year: '2025' },
 ]
 
 export type SkillGroup = { title: string; icon: string; items: string[] }
@@ -154,20 +153,23 @@ export const skillGroups: SkillGroup[] = [
   {
     title: 'Big Data',
     icon: 'cpu',
-    items: ['Apache Spark (DataFrame API, Spark SQL)', 'spark-submit', 'Partitioning', 'Parquet'],
+    items: ['Apache Spark (Spark SQL, DataFrame API)', 'spark-submit tuning', 'Partitioning', 'Parquet'],
   },
   {
-    title: 'Azure',
+    title: 'Azure & BI',
     icon: 'cloud',
-    items: ['Azure Data Factory', 'ADLS Gen2', 'Synapse Analytics', 'Microsoft Fabric', 'Cosmos DB (Cassandra API)', 'AKS'],
+    items: ['Data Factory', 'ADLS Gen2', 'Synapse', 'Microsoft Fabric', 'Cosmos DB (Cassandra API)', 'AKS', 'Power BI'],
   },
   {
-    title: 'Data Engineering',
-    icon: 'workflow',
-    items: ['ETL/ELT pipelines', 'Cloud data migration', 'Data quality & validation', 'Root-cause analysis', 'Performance tuning'],
+    title: 'DevOps & Monitoring',
+    icon: 'activity',
+    items: ['Azure DevOps', 'Git', 'Kubernetes (kubectl)', 'Linux', 'Azure Monitor', 'Log Analytics (KQL)'],
   },
-  { title: 'DevOps', icon: 'git', items: ['Azure DevOps', 'Git', 'Kubernetes (kubectl)', 'Linux'] },
-  { title: 'Monitoring & Analytics', icon: 'activity', items: ['Azure Monitor', 'Log Analytics (KQL)', 'Power BI'] },
+  {
+    title: 'Practices',
+    icon: 'workflow',
+    items: ['ETL/ELT', 'Incremental loads', 'Data quality', 'Cloud migration', 'Performance tuning', 'Root cause analysis'],
+  },
 ]
 
 export const education = {
@@ -179,5 +181,5 @@ export const education = {
 export const certifications = [
   { name: 'Microsoft Certified: Azure Fundamentals (AZ-900)', issuer: 'Microsoft', status: 'Certified' },
   { name: 'Microsoft Certified: Fabric Data Engineer Associate (DP-700)', issuer: 'Microsoft', status: 'In progress' },
-  { name: 'Azure Synapse Analytics (L1, L2) and Python', issuer: 'LTI Mindtree', status: 'Training' },
+  { name: 'Azure Synapse Analytics (L1, L2), Python', issuer: 'LTIMindtree internal', status: 'Training' },
 ]

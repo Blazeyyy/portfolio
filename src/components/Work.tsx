@@ -85,7 +85,7 @@ export function WorkSection() {
       id="work"
       eyebrow="Featured work"
       title="Production platforms I work on"
-      intro="Two client engagements at LTI Mindtree. Client details are kept general to respect confidentiality."
+      intro="Two client engagements at LTIMindtree. Client details are kept general to respect confidentiality."
     >
       <div className="space-y-8">
         {caseStudies.map((c, i) => (
