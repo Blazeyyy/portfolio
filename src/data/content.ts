@@ -13,7 +13,7 @@ export const profile = {
   resumeUrl: '/Adith_Krishna_Data_Engineer_Resume.pdf',
   resumeFileName: 'Adith_Krishna_Data_Engineer_Resume.pdf',
   summary:
-    'Data Engineer with 2+ years at LTIMindtree building, migrating and running production data pipelines on Microsoft Azure for enterprise clients German Airlines and Microsoft.',
+    'Data Engineer with 2.5+ years at LTIMindtree building, migrating and running production data pipelines on Microsoft Azure for enterprise clients German Airlines and Microsoft.',
   intro:
     "Currently engineering on a German airline's revenue-management platform, which runs 20+ concurrent Spark jobs to price 1,000+ airline markets daily.",
 }
@@ -28,7 +28,7 @@ export const navItems = [
 ]
 
 export const heroStats = [
-  { value: '2+', label: 'Years in production data engineering' },
+  { value: '2.5+', label: 'Years in production data engineering' },
   { value: '1,000+', label: 'Airline markets priced daily' },
   { value: '20+', label: 'Concurrent Spark jobs on the platform' },
   { value: '40+', label: 'Scheduled Spark pipelines supported' },
