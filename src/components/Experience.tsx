@@ -8,7 +8,7 @@ export function ExperienceSection() {
       id="experience"
       eyebrow="Experience"
       title="Production data engineering for enterprise clients"
-      intro="Two client engagements at LTIMindtree, from May 2024 to present: operating a Spark-on-Kubernetes revenue platform for Lufthansa Group and building Azure ETL/ELT analytics for Microsoft Learn."
+      intro="Two client engagements at LTIMindtree, from May 2024 to present: operating a Spark-on-Kubernetes revenue platform for German Airlines and building Azure ETL/ELT analytics for Microsoft Learn."
     >
       <ol className="relative space-y-8 border-l border-line pl-6 sm:pl-10">
         {experience.map((job, idx) => (

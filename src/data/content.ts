@@ -13,9 +13,9 @@ export const profile = {
   resumeUrl: '/Adith_Krishna_Data_Engineer_Resume.pdf',
   resumeFileName: 'Adith_Krishna_Data_Engineer_Resume.pdf',
   summary:
-    'Data Engineer with 2+ years at LTIMindtree building, migrating and running production data pipelines on Microsoft Azure for enterprise clients Lufthansa Group and Microsoft.',
+    'Data Engineer with 2+ years at LTIMindtree building, migrating and running production data pipelines on Microsoft Azure for enterprise clients German Airlines and Microsoft.',
   intro:
-    "Currently engineering on Lufthansa's PELE revenue-management platform, which runs 20+ concurrent Spark jobs to price 1,000+ airline markets daily.",
+    "Currently engineering on German Airlines' PELE revenue-management platform, which runs 20+ concurrent Spark jobs to price 1,000+ airline markets daily.",
 }
 
 export const navItems = [
@@ -49,7 +49,7 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    client: 'Lufthansa Group',
+    client: 'German Airlines',
     project: 'PELE (Price Elasticity Estimator)',
     role: 'Data Engineer',
     company: 'LTIMindtree',
@@ -177,7 +177,7 @@ export const projects: Project[] = [
   {
     id: 'pele',
     name: 'PELE — Price Elasticity Estimator',
-    client: 'Lufthansa Group',
+    client: 'German Airlines',
     tag: 'Revenue management · Spark on AKS',
     problem:
       'Airlines need price-elasticity curves and Buy-Down Adjusted Fares (BDAF) for 1,000+ markets across LH, LX, OS and SN, produced reliably every day from a landscape of dependent Spark jobs.',
@@ -254,7 +254,7 @@ export const expertise: Expertise[] = [
     title: 'Distributed processing',
     icon: 'cpu',
     text: 'Apache Spark workloads run as containers on Azure Kubernetes Service.',
-    evidence: 'Lufthansa PELE: 40+ scheduled Spark pipelines on AKS.',
+    evidence: 'German Airlines PELE: 40+ scheduled Spark pipelines on AKS.',
   },
   {
     title: 'Cloud data platforms',
@@ -272,7 +272,7 @@ export const expertise: Expertise[] = [
     title: 'Performance optimization',
     icon: 'gauge',
     text: 'Driver and executor resource tuning and spark-submit configuration for long-running workloads.',
-    evidence: 'Lufthansa PELE; Synapse SQL optimization on Microsoft Learn.',
+    evidence: 'German Airlines PELE; Synapse SQL optimization on Microsoft Learn.',
   },
   {
     title: 'Data orchestration',
