@@ -55,7 +55,7 @@ vercel --prod   # production deployment
 
 - [x] `npm run build` passes with strict TypeScript, no warnings
 - [x] All six nav links scroll to their section (desktop and mobile menu)
-- [x] Resume buttons (nav, hero, contact) serve the PDF (client details kept confidential)
+- [x] Resume buttons (nav, hero, contact) serve Adith's resume PDF as is
 - [x] LinkedIn and email links point to the resume's values; no GitHub link since the resume has none
 - [x] No horizontal overflow at 1440px, 820px and 390px widths
 - [x] No console errors or failed requests (fonts are self-hosted)
