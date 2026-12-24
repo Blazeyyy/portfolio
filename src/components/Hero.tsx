@@ -20,7 +20,7 @@ export function Hero() {
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto grid w-full max-w-6xl items-center gap-12 px-5 pb-16 sm:px-8 lg:grid-cols-[1.15fr_1fr] lg:pb-24">
+      <div className="relative mx-auto grid w-full max-w-6xl items-center gap-12 px-5 pb-12 sm:px-8 lg:grid-cols-[1.15fr_1fr] lg:pb-16">
         <div>
           <motion.p {...fade(0)} className="flex items-center gap-2 font-mono text-xs text-teal">
             <span className="h-1.5 w-1.5 rounded-full bg-teal" aria-hidden="true" />
@@ -108,20 +108,15 @@ export function Hero() {
         </motion.div>
       </div>
 
-      <div className="relative mx-auto max-w-6xl px-5 pb-6 sm:px-8">
+      <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
         <motion.dl
           {...fade(0.5)}
-          className="grid grid-cols-2 divide-line overflow-hidden rounded-2xl border border-line bg-panel/60 sm:grid-cols-4 sm:divide-x"
+          className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line lg:grid-cols-4"
         >
-          {heroStats.map((s, i) => (
-            <div
-              key={s.label}
-              className={`flex flex-col p-5 ${i % 2 === 0 ? 'border-r border-line sm:border-r-0' : ''} ${
-                i > 1 ? 'border-t border-line sm:border-t-0' : ''
-              }`}
-            >
-              <dt className="order-2 mt-1 text-xs leading-snug text-muted">{s.label}</dt>
-              <dd className="font-display text-3xl font-semibold tracking-tight">{s.value}</dd>
+          {heroStats.map((s) => (
+            <div key={s.label} className="flex flex-col bg-panel p-5 sm:p-6">
+              <dt className="order-2 mt-1.5 text-xs leading-snug text-muted sm:text-sm">{s.label}</dt>
+              <dd className="font-display text-3xl font-semibold tracking-tight text-gradient sm:text-4xl">{s.value}</dd>
             </div>
           ))}
         </motion.dl>
