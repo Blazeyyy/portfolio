@@ -158,7 +158,7 @@ export const personalProjects: PersonalProject[] = [
       { label: 'Bronze', sub: 'Schema pinned + lineage' },
       { label: 'Silver', sub: 'Validate, dedupe, MERGE' },
       { label: 'Gold + checks', sub: 'Aggregates, 7 DQ checks' },
-      { label: 'Live dashboard', sub: 'Monthly refresh' },
+      { label: 'Live dashboard', sub: 'Built from gold tables' },
     ],
     points: [
       {
@@ -175,7 +175,7 @@ export const personalProjects: PersonalProject[] = [
       },
       {
         lead: 'Tested and scheduled',
-        text: 'Unit and Delta end-to-end tests in GitHub Actions CI, plus a monthly scheduled run on real data that refreshes the dashboard.',
+        text: 'Unit and Delta end-to-end tests in GitHub Actions CI, plus a monthly scheduled run on the real data.',
       },
     ],
     stack: ['PySpark', 'Delta Lake', 'Medallion architecture', 'pytest', 'GitHub Actions', 'Chart.js'],
