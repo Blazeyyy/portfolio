@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NYC Taxi Lakehouse · Dashboard</title>
+<meta name="description" content="Live results from a PySpark + Delta Lake medallion pipeline on NYC yellow taxi public data. Personal project by Adith Krishna.">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root { --ink:#0a0b0f; --panel:#11131a; --line:#232736; --fg:#e8eaf0; --muted:#9aa1b4; --teal:#5eead4; --indigo:#818cf8; --red:#f87171; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--ink); color:var(--fg); font:15px/1.5 Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  .wrap { max-width:1120px; margin:0 auto; padding:32px 20px 64px; }
+  a { color:var(--teal); text-decoration:none; } a:hover { text-decoration:underline; }
+  header h1 { font-size:28px; margin:8px 0 6px; letter-spacing:-0.02em; }
+  .eyebrow { color:var(--teal); font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
+  .sub { color:var(--muted); max-width:760px; margin:0; }
+  .links { display:flex; gap:16px; flex-wrap:wrap; margin-top:14px; font-size:14px; }
+  .flow { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:28px 0 8px; font-size:13px; }
+  .flow .step { border:1px solid var(--line); background:var(--panel); border-radius:10px; padding:8px 12px; }
+  .flow .step b { display:block; font-size:12px; color:var(--teal); }
+  .flow .arrow { color:var(--muted); }
+  .grid { display:grid; gap:16px; }
+  .kpis { grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); margin:24px 0; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px; }
+  .kpi .label { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
+  .kpi .value { font-size:26px; font-weight:600; margin-top:4px; }
+  .two { grid-template-columns:1fr 1fr; }
+  @media (max-width: 820px) { .two { grid-template-columns:1fr; } }
+  h2 { font-size:16px; margin:0 0 4px; } .note { color:var(--muted); font-size:13px; margin:0 0 12px; }
+  .chart { position:relative; height:280px; }
+  .heat { display:grid; grid-template-columns:42px repeat(24, 1fr); gap:2px; font-size:10px; color:var(--muted); }
+  .heat div { aspect-ratio:1/1; border-radius:3px; display:flex; align-items:center; justify-content:center; }
+  .heat .lab { aspect-ratio:auto; justify-content:flex-start; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:500; }
+  .pass { color:var(--teal); } .fail { color:var(--red); } .warn { color:#fbbf24; }
+  footer { color:var(--muted); font-size:13px; margin-top:32px; }
+  #error { display:none; color:var(--red); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Personal data engineering project</div>
+    <h1>NYC Taxi Lakehouse</h1>
+    <p class="sub">A PySpark and Delta Lake pipeline that loads NYC yellow taxi trips (public TLC data) through bronze, silver and gold layers, with data quality checks on every run. Everything on this page is computed by the pipeline. Built by Adith Krishna.</p>
+    <div class="links">
+      <a href="https://github.com/Blazeyyy/nyc-taxi-lakehouse">Source code on GitHub</a>
+      <a href="https://adithportfolio.netlify.app/">Portfolio</a>
+      <span class="note" id="generated"></span>
+    </div>
+  </header>
+
+  <div class="flow">
+    <div class="step"><b>Source</b>TLC monthly Parquet</div><span class="arrow">→</span>
+    <div class="step"><b>Bronze</b>raw, schema pinned</div><span class="arrow">→</span>
+    <div class="step"><b>Silver</b>clean, dedupe, MERGE</div><span class="arrow">→</span>
+    <div class="step"><b>Gold</b>daily, hourly, zones</div><span class="arrow">→</span>
+    <div class="step"><b>Quality</b>7 checks per month</div><span class="arrow">→</span>
+    <div class="step"><b>Serve</b>this dashboard</div>
+  </div>
+
+  <p id="error">Could not load the pipeline output (data/dashboard.json).</p>
+
+  <div class="grid kpis" id="kpis"></div>
+
+  <div class="grid two">
+    <div class="card"><h2>Trips per day</h2><p class="note">Clean trips after the silver layer.</p><div class="chart"><canvas id="daily"></canvas></div></div>
+    <div class="card"><h2>Congestion pricing fees per day</h2><p class="note">Manhattan's congestion relief zone fee, charged from January 5, 2025.</p><div class="chart"><canvas id="cbd"></canvas></div></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2>When people ride</h2><p class="note">Trips by weekday and pickup hour, all months combined. Brighter means busier.</p>
+    <div class="heat" id="heat"></div>
+  </div>
+
+  <div class="grid two" style="margin-top:16px">
+    <div class="card"><h2>Busiest pickup zones</h2><p class="note">Top 10 across all months.</p><div class="chart" style="height:340px"><canvas id="zones"></canvas></div></div>
+    <div class="card"><h2>How riders pay</h2><p class="note">Share of trips by payment type.</p><div class="chart" style="height:340px"><canvas id="pay"></canvas></div></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2>Data quality, every run</h2><p class="note">Each bronze row must land in silver, quarantine or the duplicate count. Critical checks stop the pipeline if they fail.</p>
+    <table id="runs"></table>
+    <div style="height:14px"></div>
+    <table id="dq"></table>
+  </div>
+
+  <footer>Data: NYC Taxi &amp; Limousine Commission trip records (public). Personal project, not affiliated with NYC TLC.</footer>
+</div>
+
+<script>
+const fmt = new Intl.NumberFormat('en-US');
+const money = v => '$' + new Intl.NumberFormat('en-US', {notation:'compact', maximumFractionDigits:1}).format(v);
+const css = getComputedStyle(document.documentElement);
+const C = n => css.getPropertyValue(n).trim();
+Chart.defaults.color = C('--muted'); Chart.defaults.borderColor = C('--line');
+Chart.defaults.font.family = 'Inter, system-ui, sans-serif';
+
+fetch('data/dashboard.json').then(r => r.json()).then(render).catch(() => {
+  document.getElementById('error').style.display = 'block';
+});
+
+function render(d) {
+  document.getElementById('generated').textContent =
+    'Months: ' + d.months.join(', ') + ' · last run ' + d.generated_at.replace('T', ' ').slice(0, 16) + ' UTC';
+  const daily = d.daily_kpis;
+  const trips = daily.reduce((a, r) => a + r.trips, 0);
+  const revenue = daily.reduce((a, r) => a + r.revenue, 0);
+  const w = k => daily.reduce((a, r) => a + r[k] * r.trips, 0) / trips;
+  const bronze = d.run_stats.reduce((a, r) => a + r.bronze_rows, 0);
+  const quarantined = d.run_stats.reduce((a, r) => a + r.quarantined_rows, 0);
+  const tiles = [
+    ['Clean trips', fmt.format(trips)],
+    ['Revenue', money(revenue)],
+    ['Avg fare', '$' + w('avg_fare').toFixed(2)],
+    ['Avg trip time', w('avg_duration_min').toFixed(1) + ' min'],
+    ['Avg distance', w('avg_distance_mi').toFixed(2) + ' mi'],
+    ['Rows quarantined', (quarantined * 100 / bronze).toFixed(1) + '%'],
+  ];
+  document.getElementById('kpis').innerHTML = tiles.map(([l, v]) =>
+    `<div class="card kpi"><div class="label">${l}</div><div class="value">${v}</div></div>`).join('');
+
+  const labels = daily.map(r => r.pickup_date);
+  line('daily', labels, daily.map(r => r.trips), C('--teal'));
+  line('cbd', labels, daily.map(r => r.cbd_fees), C('--indigo'), v => money(v));
+
+  // heatmap
+  const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const grid = Array.from({length: 7}, () => Array(24).fill(0));
+  d.hourly_demand.forEach(r => grid[r.pickup_dow - 1][r.pickup_hour] += r.trips);
+  const max = Math.max(...grid.flat());
+  let html = '<div class="lab"></div>' + [...Array(24).keys()].map(h => `<div>${h % 3 ? '' : h}</div>`).join('');
+  [1, 2, 3, 4, 5, 6, 0].forEach(i => {
+    html += `<div class="lab">${days[i]}</div>` + grid[i].map((v, h) =>
+      `<div title="${days[i]} ${h}:00 · ${fmt.format(v)} trips" style="background:rgba(94,234,212,${(0.06 + 0.94 * v / max).toFixed(3)})"></div>`).join('');
+  });
+  document.getElementById('heat').innerHTML = html;
+
+  // zones
+  const zt = {};
+  d.top_pickup_zones.forEach(r => zt[r.pickup_zone] = (zt[r.pickup_zone] || 0) + r.trips);
+  const top = Object.entries(zt).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  new Chart(document.getElementById('zones'), {type: 'bar',
+    data: {labels: top.map(t => t[0]), datasets: [{data: top.map(t => t[1]), backgroundColor: C('--teal'), borderRadius: 4}]},
+    options: {indexAxis: 'y', maintainAspectRatio: false, plugins: {legend: {display: false}}, scales: {x: {ticks: {callback: v => fmt.format(v)}}}}});
+
+  // payment mix
+  const pt = {};
+  d.payment_mix.forEach(r => pt[r.payment_desc] = (pt[r.payment_desc] || 0) + r.trips);
+  const pays = Object.entries(pt).sort((a, b) => b[1] - a[1]);
+  const total = pays.reduce((a, p) => a + p[1], 0);
+  new Chart(document.getElementById('pay'), {type: 'bar',
+    data: {labels: pays.map(p => p[0]), datasets: [{data: pays.map(p => +(p[1] * 100 / total).toFixed(2)), backgroundColor: C('--indigo'), borderRadius: 4}]},
+    options: {maintainAspectRatio: false, plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => c.raw + '%'}}}, scales: {y: {ticks: {callback: v => v + '%'}}}}});
+
+  // runs + dq
+  document.getElementById('runs').innerHTML = '<tr><th>Month</th><th>Bronze rows</th><th>Silver rows</th><th>Quarantined</th><th>Duplicates</th><th>Run time</th></tr>' +
+    d.run_stats.map(r => `<tr><td>${r.month}</td><td>${fmt.format(r.bronze_rows)}</td><td>${fmt.format(r.silver_rows)}</td><td>${fmt.format(r.quarantined_rows)}</td><td>${fmt.format(r.duplicates_dropped)}</td><td>${r.seconds}s</td></tr>`).join('');
+  const checks = [...new Set(d.dq_results.map(r => r.check))];
+  const byKey = {}; d.dq_results.forEach(r => byKey[r.month + r.check] = r);
+  document.getElementById('dq').innerHTML = '<tr><th>Check</th>' + d.months.map(m => `<th>${m}</th>`).join('') + '</tr>' +
+    checks.map(c => '<tr><td>' + c.replaceAll('_', ' ') + '</td>' + d.months.map(m => {
+      const r = byKey[m + c]; if (!r) return '<td>-</td>';
+      const cls = r.passed ? 'pass' : (r.critical ? 'fail' : 'warn');
+      return `<td class="${cls}" title="${r.detail}">${r.passed ? 'Pass' : (r.critical ? 'Fail' : 'Warn')}</td>`;
+    }).join('') + '</tr>').join('');
+}
+
+function line(id, labels, data, color, tick) {
+  new Chart(document.getElementById(id), {type: 'line',
+    data: {labels, datasets: [{data, borderColor: color, backgroundColor: color + '22', fill: true, pointRadius: 0, tension: .25, borderWidth: 2}]},
+    options: {maintainAspectRatio: false, plugins: {legend: {display: false}},
+      scales: {x: {ticks: {maxTicksLimit: 8}}, y: {ticks: {callback: tick || (v => fmt.format(v))}}}}});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,5225 @@
+{
+ "generated_at": "2026-12-24T20:34:22+00:00",
+ "months": [
+  "2025-01",
+  "2025-02",
+  "2025-03"
+ ],
+ "run_stats": [
+  {
+   "month": "2025-01",
+   "bronze_rows": 3475226,
+   "silver_rows": 3251811,
+   "quarantined_rows": 223415,
+   "duplicates_dropped": 0,
+   "seconds": 156.1
+  },
+  {
+   "month": "2025-02",
+   "bronze_rows": 3577543,
+   "silver_rows": 3305647,
+   "quarantined_rows": 271896,
+   "duplicates_dropped": 0,
+   "seconds": 182.5
+  },
+  {
+   "month": "2025-03",
+   "bronze_rows": 4145257,
+   "silver_rows": 3826289,
+   "quarantined_rows": 318968,
+   "duplicates_dropped": 0,
+   "seconds": 203.5
+  }
+ ],
+ "daily_kpis": [
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-01",
+   "trips": 80998,
+   "revenue": 2313009.98,
+   "avg_fare": 20.2,
+   "avg_distance_mi": 3.96,
+   "avg_duration_min": 14.98,
+   "card_tip_pct": 21.59,
+   "cbd_fees": 0.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-02",
+   "trips": 80614,
+   "revenue": 2375227.68,
+   "avg_fare": 20.26,
+   "avg_distance_mi": 3.73,
+   "avg_duration_min": 16.25,
+   "card_tip_pct": 21.66,
+   "cbd_fees": 0.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-03",
+   "trips": 87022,
+   "revenue": 2438311.56,
+   "avg_fare": 19.07,
+   "avg_distance_mi": 3.42,
+   "avg_duration_min": 15.57,
+   "card_tip_pct": 22.04,
+   "cbd_fees": 0.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-04",
+   "trips": 93755,
+   "revenue": 2501260.19,
+   "avg_fare": 18.53,
+   "avg_distance_mi": 3.27,
+   "avg_duration_min": 14.62,
+   "card_tip_pct": 21.95,
+   "cbd_fees": 292.5
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-05",
+   "trips": 76080,
+   "revenue": 2228328.86,
+   "avg_fare": 20.01,
+   "avg_distance_mi": 3.87,
+   "avg_duration_min": 14.14,
+   "card_tip_pct": 21.89,
+   "cbd_fees": 38019.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-06",
+   "trips": 76786,
+   "revenue": 2209881.94,
+   "avg_fare": 19.12,
+   "avg_distance_mi": 3.55,
+   "avg_duration_min": 14.86,
+   "card_tip_pct": 22.45,
+   "cbd_fees": 38112.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-07",
+   "trips": 95726,
+   "revenue": 2575460.74,
+   "avg_fare": 17.61,
+   "avg_distance_mi": 3.08,
+   "avg_duration_min": 14.34,
+   "card_tip_pct": 23.29,
+   "cbd_fees": 50423.25
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-08",
+   "trips": 107135,
+   "revenue": 2817270.3,
+   "avg_fare": 17.19,
+   "avg_distance_mi": 2.93,
+   "avg_duration_min": 14.43,
+   "card_tip_pct": 23.58,
+   "cbd_fees": 58160.25
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-09",
+   "trips": 111934,
+   "revenue": 3004365.16,
+   "avg_fare": 17.63,
+   "avg_distance_mi": 3.03,
+   "avg_duration_min": 14.92,
+   "card_tip_pct": 23.42,
+   "cbd_fees": 60983.25
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-10",
+   "trips": 104829,
+   "revenue": 2851837.71,
+   "avg_fare": 17.93,
+   "avg_distance_mi": 3.16,
+   "avg_duration_min": 14.85,
+   "card_tip_pct": 23.13,
+   "cbd_fees": 56622.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-11",
+   "trips": 115736,
+   "revenue": 2903406.4,
+   "avg_fare": 16.88,
+   "avg_distance_mi": 2.99,
+   "avg_duration_min": 13.45,
+   "card_tip_pct": 22.83,
+   "cbd_fees": 67251.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-12",
+   "trips": 96810,
+   "revenue": 2628606.61,
+   "avg_fare": 18.48,
+   "avg_distance_mi": 3.55,
+   "avg_duration_min": 13.53,
+   "card_tip_pct": 22.66,
+   "cbd_fees": 55026.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-13",
+   "trips": 94519,
+   "revenue": 2598483.13,
+   "avg_fare": 18.08,
+   "avg_distance_mi": 3.28,
+   "avg_duration_min": 14.65,
+   "card_tip_pct": 23.27,
+   "cbd_fees": 51177.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-14",
+   "trips": 113880,
+   "revenue": 3029865.69,
+   "avg_fare": 17.42,
+   "avg_distance_mi": 2.97,
+   "avg_duration_min": 14.67,
+   "card_tip_pct": 23.59,
+   "cbd_fees": 63615.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-15",
+   "trips": 118025,
+   "revenue": 3151667.8,
+   "avg_fare": 17.57,
+   "avg_distance_mi": 2.99,
+   "avg_duration_min": 14.97,
+   "card_tip_pct": 23.43,
+   "cbd_fees": 65760.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-16",
+   "trips": 128853,
+   "revenue": 3494917.27,
+   "avg_fare": 17.96,
+   "avg_distance_mi": 3.04,
+   "avg_duration_min": 15.28,
+   "card_tip_pct": 23.33,
+   "cbd_fees": 72581.25
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-17",
+   "trips": 111457,
+   "revenue": 3050102.44,
+   "avg_fare": 18.19,
+   "avg_distance_mi": 3.17,
+   "avg_duration_min": 15.53,
+   "card_tip_pct": 23.13,
+   "cbd_fees": 61077.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-18",
+   "trips": 112722,
+   "revenue": 2787552.83,
+   "avg_fare": 16.82,
+   "avg_distance_mi": 2.99,
+   "avg_duration_min": 13.92,
+   "card_tip_pct": 22.84,
+   "cbd_fees": 65425.5
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-19",
+   "trips": 109419,
+   "revenue": 2697227.75,
+   "avg_fare": 17.18,
+   "avg_distance_mi": 3.13,
+   "avg_duration_min": 12.75,
+   "card_tip_pct": 22.74,
+   "cbd_fees": 62331.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-20",
+   "trips": 84008,
+   "revenue": 3278459.99,
+   "avg_fare": 30.18,
+   "avg_distance_mi": 4.02,
+   "avg_duration_min": 13.87,
+   "card_tip_pct": 22.58,
+   "cbd_fees": 42750.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-21",
+   "trips": 109304,
+   "revenue": 2939387.14,
+   "avg_fare": 17.9,
+   "avg_distance_mi": 3.11,
+   "avg_duration_min": 14.91,
+   "card_tip_pct": 23.28,
+   "cbd_fees": 58767.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-22",
+   "trips": 117726,
+   "revenue": 3073111.18,
+   "avg_fare": 17.26,
+   "avg_distance_mi": 2.86,
+   "avg_duration_min": 14.75,
+   "card_tip_pct": 23.44,
+   "cbd_fees": 65352.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-23",
+   "trips": 126821,
+   "revenue": 3368019.61,
+   "avg_fare": 17.59,
+   "avg_distance_mi": 2.9,
+   "avg_duration_min": 15.2,
+   "card_tip_pct": 23.4,
+   "cbd_fees": 70950.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-24",
+   "trips": 119532,
+   "revenue": 3164107.42,
+   "avg_fare": 17.54,
+   "avg_distance_mi": 2.98,
+   "avg_duration_min": 15.14,
+   "card_tip_pct": 23.15,
+   "cbd_fees": 65304.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-25",
+   "trips": 129034,
+   "revenue": 3165739.2,
+   "avg_fare": 16.68,
+   "avg_distance_mi": 2.8,
+   "avg_duration_min": 13.92,
+   "card_tip_pct": 22.86,
+   "cbd_fees": 76145.25
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-26",
+   "trips": 96591,
+   "revenue": 2605972.89,
+   "avg_fare": 18.47,
+   "avg_distance_mi": 3.49,
+   "avg_duration_min": 13.6,
+   "card_tip_pct": 22.41,
+   "cbd_fees": 54535.5
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-27",
+   "trips": 88115,
+   "revenue": 2439699.96,
+   "avg_fare": 18.29,
+   "avg_distance_mi": 3.31,
+   "avg_duration_min": 15.14,
+   "card_tip_pct": 22.83,
+   "cbd_fees": 46401.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-28",
+   "trips": 107096,
+   "revenue": 2822921.4,
+   "avg_fare": 17.3,
+   "avg_distance_mi": 2.95,
+   "avg_duration_min": 14.94,
+   "card_tip_pct": 23.39,
+   "cbd_fees": 58755.0
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-29",
+   "trips": 112980,
+   "revenue": 2994892.56,
+   "avg_fare": 17.4,
+   "avg_distance_mi": 2.99,
+   "avg_duration_min": 14.94,
+   "card_tip_pct": 23.35,
+   "cbd_fees": 62990.25
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-30",
+   "trips": 123275,
+   "revenue": 3334397.41,
+   "avg_fare": 17.92,
+   "avg_distance_mi": 3.01,
+   "avg_duration_min": 15.71,
+   "card_tip_pct": 23.26,
+   "cbd_fees": 69224.25
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_date": "2025-01-31",
+   "trips": 121029,
+   "revenue": 3209204.18,
+   "avg_fare": 17.71,
+   "avg_distance_mi": 3.03,
+   "avg_duration_min": 15.37,
+   "card_tip_pct": 23.07,
+   "cbd_fees": 66223.5
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-01",
+   "trips": 139416,
+   "revenue": 3404396.64,
+   "avg_fare": 16.82,
+   "avg_distance_mi": 2.81,
+   "avg_duration_min": 14.18,
+   "card_tip_pct": 22.7,
+   "cbd_fees": 82035.75
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-02",
+   "trips": 116275,
+   "revenue": 3012695.64,
+   "avg_fare": 17.96,
+   "avg_distance_mi": 3.34,
+   "avg_duration_min": 13.67,
+   "card_tip_pct": 22.43,
+   "cbd_fees": 65112.0
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-03",
+   "trips": 92406,
+   "revenue": 2556795.75,
+   "avg_fare": 18.46,
+   "avg_distance_mi": 3.35,
+   "avg_duration_min": 15.27,
+   "card_tip_pct": 22.78,
+   "cbd_fees": 48764.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-04",
+   "trips": 112068,
+   "revenue": 2950724.0,
+   "avg_fare": 17.32,
+   "avg_distance_mi": 2.9,
+   "avg_duration_min": 15.09,
+   "card_tip_pct": 23.36,
+   "cbd_fees": 62075.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-05",
+   "trips": 119276,
+   "revenue": 3207924.07,
+   "avg_fare": 17.79,
+   "avg_distance_mi": 2.93,
+   "avg_duration_min": 15.65,
+   "card_tip_pct": 23.24,
+   "cbd_fees": 67208.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-06",
+   "trips": 117396,
+   "revenue": 3142998.27,
+   "avg_fare": 17.79,
+   "avg_distance_mi": 2.94,
+   "avg_duration_min": 15.35,
+   "card_tip_pct": 23.13,
+   "cbd_fees": 65926.5
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-07",
+   "trips": 126244,
+   "revenue": 3329339.51,
+   "avg_fare": 17.57,
+   "avg_distance_mi": 2.97,
+   "avg_duration_min": 15.41,
+   "card_tip_pct": 22.91,
+   "cbd_fees": 70305.0
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-08",
+   "trips": 136075,
+   "revenue": 3398781.77,
+   "avg_fare": 17.41,
+   "avg_distance_mi": 2.73,
+   "avg_duration_min": 14.6,
+   "card_tip_pct": 22.69,
+   "cbd_fees": 79250.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-09",
+   "trips": 114049,
+   "revenue": 3062478.98,
+   "avg_fare": 19.12,
+   "avg_distance_mi": 3.49,
+   "avg_duration_min": 13.57,
+   "card_tip_pct": 22.21,
+   "cbd_fees": 61101.0
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-10",
+   "trips": 100753,
+   "revenue": 2817386.18,
+   "avg_fare": 18.76,
+   "avg_distance_mi": 3.35,
+   "avg_duration_min": 15.81,
+   "card_tip_pct": 22.84,
+   "cbd_fees": 53063.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-11",
+   "trips": 116078,
+   "revenue": 3054135.54,
+   "avg_fare": 17.51,
+   "avg_distance_mi": 2.87,
+   "avg_duration_min": 15.25,
+   "card_tip_pct": 23.31,
+   "cbd_fees": 64185.75
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-12",
+   "trips": 118626,
+   "revenue": 3100654.2,
+   "avg_fare": 17.35,
+   "avg_distance_mi": 2.91,
+   "avg_duration_min": 14.91,
+   "card_tip_pct": 23.35,
+   "cbd_fees": 66218.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-13",
+   "trips": 130477,
+   "revenue": 3508584.72,
+   "avg_fare": 18.05,
+   "avg_distance_mi": 3.03,
+   "avg_duration_min": 15.91,
+   "card_tip_pct": 23.09,
+   "cbd_fees": 73257.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-14",
+   "trips": 141464,
+   "revenue": 3854341.94,
+   "avg_fare": 18.79,
+   "avg_distance_mi": 3.05,
+   "avg_duration_min": 16.62,
+   "card_tip_pct": 22.7,
+   "cbd_fees": 77666.75
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-15",
+   "trips": 137398,
+   "revenue": 3348140.79,
+   "avg_fare": 17.07,
+   "avg_distance_mi": 2.93,
+   "avg_duration_min": 14.06,
+   "card_tip_pct": 22.65,
+   "cbd_fees": 80854.5
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-16",
+   "trips": 104643,
+   "revenue": 2685921.8,
+   "avg_fare": 18.07,
+   "avg_distance_mi": 3.35,
+   "avg_duration_min": 13.73,
+   "card_tip_pct": 22.42,
+   "cbd_fees": 59747.75
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-17",
+   "trips": 88491,
+   "revenue": 2463905.77,
+   "avg_fare": 19.13,
+   "avg_distance_mi": 3.79,
+   "avg_duration_min": 13.84,
+   "card_tip_pct": 22.51,
+   "cbd_fees": 47498.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-18",
+   "trips": 108688,
+   "revenue": 2998020.88,
+   "avg_fare": 18.38,
+   "avg_distance_mi": 3.28,
+   "avg_duration_min": 15.27,
+   "card_tip_pct": 22.92,
+   "cbd_fees": 59204.0
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-19",
+   "trips": 114621,
+   "revenue": 3035837.06,
+   "avg_fare": 17.61,
+   "avg_distance_mi": 2.98,
+   "avg_duration_min": 15.21,
+   "card_tip_pct": 22.96,
+   "cbd_fees": 63417.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-20",
+   "trips": 130198,
+   "revenue": 3422570.78,
+   "avg_fare": 17.53,
+   "avg_distance_mi": 2.93,
+   "avg_duration_min": 15.26,
+   "card_tip_pct": 23.09,
+   "cbd_fees": 73034.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-21",
+   "trips": 122730,
+   "revenue": 3385072.75,
+   "avg_fare": 18.8,
+   "avg_distance_mi": 3.08,
+   "avg_duration_min": 15.04,
+   "card_tip_pct": 23.02,
+   "cbd_fees": 66764.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-22",
+   "trips": 131305,
+   "revenue": 3293220.83,
+   "avg_fare": 17.44,
+   "avg_distance_mi": 3.1,
+   "avg_duration_min": 14.34,
+   "card_tip_pct": 22.56,
+   "cbd_fees": 75934.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-23",
+   "trips": 101647,
+   "revenue": 2809927.79,
+   "avg_fare": 19.24,
+   "avg_distance_mi": 3.72,
+   "avg_duration_min": 14.21,
+   "card_tip_pct": 22.03,
+   "cbd_fees": 55602.0
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-24",
+   "trips": 90712,
+   "revenue": 2587733.95,
+   "avg_fare": 19.16,
+   "avg_distance_mi": 3.53,
+   "avg_duration_min": 15.63,
+   "card_tip_pct": 22.6,
+   "cbd_fees": 46364.75
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-25",
+   "trips": 107835,
+   "revenue": 2931828.62,
+   "avg_fare": 18.07,
+   "avg_distance_mi": 3.16,
+   "avg_duration_min": 15.5,
+   "card_tip_pct": 23.13,
+   "cbd_fees": 57947.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-26",
+   "trips": 119576,
+   "revenue": 3308020.45,
+   "avg_fare": 18.47,
+   "avg_distance_mi": 3.17,
+   "avg_duration_min": 15.97,
+   "card_tip_pct": 23.15,
+   "cbd_fees": 65928.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-27",
+   "trips": 132384,
+   "revenue": 3678382.64,
+   "avg_fare": 18.64,
+   "avg_distance_mi": 3.15,
+   "avg_duration_min": 16.33,
+   "card_tip_pct": 23.07,
+   "cbd_fees": 73824.75
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_date": "2025-02-28",
+   "trips": 134816,
+   "revenue": 3706778.01,
+   "avg_fare": 18.71,
+   "avg_distance_mi": 3.22,
+   "avg_duration_min": 15.83,
+   "card_tip_pct": 22.93,
+   "cbd_fees": 73574.25
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-01",
+   "trips": 152683,
+   "revenue": 3930442.42,
+   "avg_fare": 18.16,
+   "avg_distance_mi": 3.05,
+   "avg_duration_min": 14.31,
+   "card_tip_pct": 22.51,
+   "cbd_fees": 88275.5
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-02",
+   "trips": 119763,
+   "revenue": 3284158.87,
+   "avg_fare": 19.35,
+   "avg_distance_mi": 3.58,
+   "avg_duration_min": 13.98,
+   "card_tip_pct": 22.23,
+   "cbd_fees": 64896.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-03",
+   "trips": 103192,
+   "revenue": 2911321.83,
+   "avg_fare": 18.88,
+   "avg_distance_mi": 3.43,
+   "avg_duration_min": 15.45,
+   "card_tip_pct": 22.83,
+   "cbd_fees": 54560.25
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-04",
+   "trips": 116017,
+   "revenue": 3151563.89,
+   "avg_fare": 18.13,
+   "avg_distance_mi": 3.08,
+   "avg_duration_min": 15.4,
+   "card_tip_pct": 23.1,
+   "cbd_fees": 63989.75
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-05",
+   "trips": 132533,
+   "revenue": 3639944.68,
+   "avg_fare": 18.7,
+   "avg_distance_mi": 2.91,
+   "avg_duration_min": 15.71,
+   "card_tip_pct": 23.2,
+   "cbd_fees": 72201.25
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-06",
+   "trips": 134365,
+   "revenue": 3685569.64,
+   "avg_fare": 18.34,
+   "avg_distance_mi": 3.11,
+   "avg_duration_min": 15.69,
+   "card_tip_pct": 23.12,
+   "cbd_fees": 74944.25
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-07",
+   "trips": 125544,
+   "revenue": 3423091.23,
+   "avg_fare": 18.4,
+   "avg_distance_mi": 3.16,
+   "avg_duration_min": 15.67,
+   "card_tip_pct": 22.75,
+   "cbd_fees": 67656.75
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-08",
+   "trips": 137657,
+   "revenue": 3457591.66,
+   "avg_fare": 17.46,
+   "avg_distance_mi": 3.03,
+   "avg_duration_min": 14.31,
+   "card_tip_pct": 22.53,
+   "cbd_fees": 79276.75
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-09",
+   "trips": 109543,
+   "revenue": 3076163.56,
+   "avg_fare": 19.79,
+   "avg_distance_mi": 3.76,
+   "avg_duration_min": 15.22,
+   "card_tip_pct": 22.06,
+   "cbd_fees": 59426.5
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-10",
+   "trips": 98120,
+   "revenue": 2850147.86,
+   "avg_fare": 19.61,
+   "avg_distance_mi": 3.59,
+   "avg_duration_min": 16.37,
+   "card_tip_pct": 22.63,
+   "cbd_fees": 51294.5
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-11",
+   "trips": 116902,
+   "revenue": 3274280.42,
+   "avg_fare": 18.84,
+   "avg_distance_mi": 3.17,
+   "avg_duration_min": 16.52,
+   "card_tip_pct": 22.97,
+   "cbd_fees": 64385.25
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-12",
+   "trips": 128643,
+   "revenue": 3577053.87,
+   "avg_fare": 18.58,
+   "avg_distance_mi": 3.11,
+   "avg_duration_min": 16.23,
+   "card_tip_pct": 23.15,
+   "cbd_fees": 72235.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-13",
+   "trips": 143506,
+   "revenue": 4012756.78,
+   "avg_fare": 18.9,
+   "avg_distance_mi": 3.12,
+   "avg_duration_min": 16.37,
+   "card_tip_pct": 22.96,
+   "cbd_fees": 80925.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-14",
+   "trips": 132597,
+   "revenue": 3672467.62,
+   "avg_fare": 18.74,
+   "avg_distance_mi": 3.25,
+   "avg_duration_min": 15.91,
+   "card_tip_pct": 22.75,
+   "cbd_fees": 73476.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-15",
+   "trips": 141864,
+   "revenue": 3696954.76,
+   "avg_fare": 18.29,
+   "avg_distance_mi": 3.17,
+   "avg_duration_min": 15.03,
+   "card_tip_pct": 22.36,
+   "cbd_fees": 83406.75
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-16",
+   "trips": 110389,
+   "revenue": 3140459.11,
+   "avg_fare": 20.14,
+   "avg_distance_mi": 3.78,
+   "avg_duration_min": 15.16,
+   "card_tip_pct": 22.01,
+   "cbd_fees": 60247.25
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-17",
+   "trips": 103674,
+   "revenue": 3178846.55,
+   "avg_fare": 21.08,
+   "avg_distance_mi": 3.79,
+   "avg_duration_min": 17.59,
+   "card_tip_pct": 22.15,
+   "cbd_fees": 55363.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-18",
+   "trips": 115427,
+   "revenue": 3262334.58,
+   "avg_fare": 19.12,
+   "avg_distance_mi": 3.26,
+   "avg_duration_min": 16.39,
+   "card_tip_pct": 22.88,
+   "cbd_fees": 65168.75
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-19",
+   "trips": 118873,
+   "revenue": 3341945.61,
+   "avg_fare": 18.88,
+   "avg_distance_mi": 3.24,
+   "avg_duration_min": 16.35,
+   "card_tip_pct": 22.92,
+   "cbd_fees": 68128.75
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-20",
+   "trips": 140512,
+   "revenue": 4027884.91,
+   "avg_fare": 19.62,
+   "avg_distance_mi": 3.21,
+   "avg_duration_min": 16.53,
+   "card_tip_pct": 22.92,
+   "cbd_fees": 80457.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-21",
+   "trips": 123648,
+   "revenue": 3521500.82,
+   "avg_fare": 19.36,
+   "avg_distance_mi": 3.44,
+   "avg_duration_min": 16.25,
+   "card_tip_pct": 22.64,
+   "cbd_fees": 68936.25
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-22",
+   "trips": 132381,
+   "revenue": 3533374.04,
+   "avg_fare": 18.69,
+   "avg_distance_mi": 3.25,
+   "avg_duration_min": 14.91,
+   "card_tip_pct": 22.31,
+   "cbd_fees": 77416.5
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-23",
+   "trips": 112688,
+   "revenue": 3264541.23,
+   "avg_fare": 20.43,
+   "avg_distance_mi": 3.89,
+   "avg_duration_min": 14.92,
+   "card_tip_pct": 21.95,
+   "cbd_fees": 62486.5
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-24",
+   "trips": 102399,
+   "revenue": 3040905.08,
+   "avg_fare": 20.33,
+   "avg_distance_mi": 3.6,
+   "avg_duration_min": 17.04,
+   "card_tip_pct": 22.37,
+   "cbd_fees": 55022.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-25",
+   "trips": 111563,
+   "revenue": 3183345.37,
+   "avg_fare": 19.24,
+   "avg_distance_mi": 3.33,
+   "avg_duration_min": 16.23,
+   "card_tip_pct": 22.87,
+   "cbd_fees": 62791.75
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-26",
+   "trips": 122138,
+   "revenue": 3459126.73,
+   "avg_fare": 18.99,
+   "avg_distance_mi": 3.22,
+   "avg_duration_min": 16.19,
+   "card_tip_pct": 23.1,
+   "cbd_fees": 69543.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-27",
+   "trips": 131595,
+   "revenue": 3829512.13,
+   "avg_fare": 19.73,
+   "avg_distance_mi": 3.35,
+   "avg_duration_min": 16.9,
+   "card_tip_pct": 22.98,
+   "cbd_fees": 75250.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-28",
+   "trips": 125374,
+   "revenue": 3558902.42,
+   "avg_fare": 19.28,
+   "avg_distance_mi": 3.36,
+   "avg_duration_min": 16.22,
+   "card_tip_pct": 22.86,
+   "cbd_fees": 69958.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-29",
+   "trips": 151196,
+   "revenue": 4069625.77,
+   "avg_fare": 19.17,
+   "avg_distance_mi": 3.18,
+   "avg_duration_min": 15.25,
+   "card_tip_pct": 22.12,
+   "cbd_fees": 87474.75
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-30",
+   "trips": 125401,
+   "revenue": 3686660.45,
+   "avg_fare": 21.35,
+   "avg_distance_mi": 3.92,
+   "avg_duration_min": 15.01,
+   "card_tip_pct": 21.78,
+   "cbd_fees": 67786.25
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_date": "2025-03-31",
+   "trips": 106102,
+   "revenue": 3111667.21,
+   "avg_fare": 20.03,
+   "avg_distance_mi": 3.7,
+   "avg_duration_min": 15.55,
+   "card_tip_pct": 22.46,
+   "cbd_fees": 55860.75
+  }
+ ],
+ "hourly_demand": [
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 0,
+   "trips": 25277,
+   "avg_duration_min": 12.6
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 1,
+   "trips": 20078,
+   "avg_duration_min": 11.77
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 2,
+   "trips": 14074,
+   "avg_duration_min": 11.38
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 3,
+   "trips": 8825,
+   "avg_duration_min": 11.52
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 4,
+   "trips": 4796,
+   "avg_duration_min": 12.5
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 5,
+   "trips": 2113,
+   "avg_duration_min": 15.44
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 6,
+   "trips": 3204,
+   "avg_duration_min": 14.57
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 7,
+   "trips": 4759,
+   "avg_duration_min": 14.08
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 8,
+   "trips": 7266,
+   "avg_duration_min": 12.49
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 9,
+   "trips": 11363,
+   "avg_duration_min": 11.7
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 10,
+   "trips": 15847,
+   "avg_duration_min": 11.73
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 11,
+   "trips": 19137,
+   "avg_duration_min": 12.04
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 12,
+   "trips": 21648,
+   "avg_duration_min": 12.93
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 13,
+   "trips": 23314,
+   "avg_duration_min": 13.98
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 14,
+   "trips": 25048,
+   "avg_duration_min": 14.64
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 15,
+   "trips": 23546,
+   "avg_duration_min": 15.23
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 16,
+   "trips": 23446,
+   "avg_duration_min": 15.34
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 17,
+   "trips": 23459,
+   "avg_duration_min": 14.54
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 18,
+   "trips": 23102,
+   "avg_duration_min": 13.73
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 19,
+   "trips": 19031,
+   "avg_duration_min": 13.96
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 20,
+   "trips": 17515,
+   "avg_duration_min": 13.73
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 21,
+   "trips": 16835,
+   "avg_duration_min": 13.36
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 22,
+   "trips": 14812,
+   "avg_duration_min": 13.83
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 1,
+   "pickup_hour": 23,
+   "trips": 10405,
+   "avg_duration_min": 14.1
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 0,
+   "trips": 6792,
+   "avg_duration_min": 14.4
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 1,
+   "trips": 3484,
+   "avg_duration_min": 13.95
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 2,
+   "trips": 1997,
+   "avg_duration_min": 14.01
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 3,
+   "trips": 1395,
+   "avg_duration_min": 13.95
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 4,
+   "trips": 1663,
+   "avg_duration_min": 16.14
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 5,
+   "trips": 2809,
+   "avg_duration_min": 17.11
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 6,
+   "trips": 6460,
+   "avg_duration_min": 15.78
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 7,
+   "trips": 12985,
+   "avg_duration_min": 15.58
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 8,
+   "trips": 17441,
+   "avg_duration_min": 15.28
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 9,
+   "trips": 16698,
+   "avg_duration_min": 14.66
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 10,
+   "trips": 17041,
+   "avg_duration_min": 14.48
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 11,
+   "trips": 18089,
+   "avg_duration_min": 14.66
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 12,
+   "trips": 18985,
+   "avg_duration_min": 14.42
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 13,
+   "trips": 20254,
+   "avg_duration_min": 14.55
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 14,
+   "trips": 21981,
+   "avg_duration_min": 15.79
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 15,
+   "trips": 23549,
+   "avg_duration_min": 16.29
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 16,
+   "trips": 22662,
+   "avg_duration_min": 16.08
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 17,
+   "trips": 24928,
+   "avg_duration_min": 14.57
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 18,
+   "trips": 25049,
+   "avg_duration_min": 13.2
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 19,
+   "trips": 20337,
+   "avg_duration_min": 12.87
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 20,
+   "trips": 18626,
+   "avg_duration_min": 12.81
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 21,
+   "trips": 18440,
+   "avg_duration_min": 13.3
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 22,
+   "trips": 13314,
+   "avg_duration_min": 14.53
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 2,
+   "pickup_hour": 23,
+   "trips": 8449,
+   "avg_duration_min": 15.71
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 0,
+   "trips": 4314,
+   "avg_duration_min": 15.41
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 1,
+   "trips": 1783,
+   "avg_duration_min": 15.3
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 2,
+   "trips": 944,
+   "avg_duration_min": 13.28
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 3,
+   "trips": 669,
+   "avg_duration_min": 14.13
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 4,
+   "trips": 1006,
+   "avg_duration_min": 15.97
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 5,
+   "trips": 2702,
+   "avg_duration_min": 15.86
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 6,
+   "trips": 7496,
+   "avg_duration_min": 15.38
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 7,
+   "trips": 17223,
+   "avg_duration_min": 15.42
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 8,
+   "trips": 24157,
+   "avg_duration_min": 15.69
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 9,
+   "trips": 22781,
+   "avg_duration_min": 15.97
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 10,
+   "trips": 20608,
+   "avg_duration_min": 16.16
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 11,
+   "trips": 20732,
+   "avg_duration_min": 15.81
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 12,
+   "trips": 22109,
+   "avg_duration_min": 15.76
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 13,
+   "trips": 22458,
+   "avg_duration_min": 15.59
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 14,
+   "trips": 25077,
+   "avg_duration_min": 16.3
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 15,
+   "trips": 26959,
+   "avg_duration_min": 16.22
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 16,
+   "trips": 26876,
+   "avg_duration_min": 15.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 17,
+   "trips": 31732,
+   "avg_duration_min": 14.74
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 18,
+   "trips": 32918,
+   "avg_duration_min": 13.21
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 19,
+   "trips": 26136,
+   "avg_duration_min": 12.45
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 20,
+   "trips": 26920,
+   "avg_duration_min": 12.53
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 21,
+   "trips": 29680,
+   "avg_duration_min": 12.74
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 22,
+   "trips": 20283,
+   "avg_duration_min": 12.9
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 3,
+   "pickup_hour": 23,
+   "trips": 10443,
+   "avg_duration_min": 13.53
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 0,
+   "trips": 11278,
+   "avg_duration_min": 15.19
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 1,
+   "trips": 9438,
+   "avg_duration_min": 15.39
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 2,
+   "trips": 7173,
+   "avg_duration_min": 14.59
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 3,
+   "trips": 4633,
+   "avg_duration_min": 13.47
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 4,
+   "trips": 3438,
+   "avg_duration_min": 14.49
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 5,
+   "trips": 3816,
+   "avg_duration_min": 15.71
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 6,
+   "trips": 8581,
+   "avg_duration_min": 15.13
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 7,
+   "trips": 18941,
+   "avg_duration_min": 15.18
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 8,
+   "trips": 25892,
+   "avg_duration_min": 15.25
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 9,
+   "trips": 24379,
+   "avg_duration_min": 15.24
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 10,
+   "trips": 23298,
+   "avg_duration_min": 15.65
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 11,
+   "trips": 24589,
+   "avg_duration_min": 15.6
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 12,
+   "trips": 26943,
+   "avg_duration_min": 15.59
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 13,
+   "trips": 28010,
+   "avg_duration_min": 15.83
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 14,
+   "trips": 30400,
+   "avg_duration_min": 16.14
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 15,
+   "trips": 32896,
+   "avg_duration_min": 16.05
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 16,
+   "trips": 32177,
+   "avg_duration_min": 16.28
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 17,
+   "trips": 38283,
+   "avg_duration_min": 15.22
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 18,
+   "trips": 39694,
+   "avg_duration_min": 13.81
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 19,
+   "trips": 33405,
+   "avg_duration_min": 13.27
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 20,
+   "trips": 32723,
+   "avg_duration_min": 13.08
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 21,
+   "trips": 35334,
+   "avg_duration_min": 13.01
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 22,
+   "trips": 27645,
+   "avg_duration_min": 13.29
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 4,
+   "pickup_hour": 23,
+   "trips": 13898,
+   "avg_duration_min": 13.58
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 0,
+   "trips": 6686,
+   "avg_duration_min": 13.42
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 1,
+   "trips": 2860,
+   "avg_duration_min": 11.78
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 2,
+   "trips": 1616,
+   "avg_duration_min": 11.4
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 3,
+   "trips": 1176,
+   "avg_duration_min": 12.93
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 4,
+   "trips": 1457,
+   "avg_duration_min": 15.56
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 5,
+   "trips": 3458,
+   "avg_duration_min": 16.35
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 6,
+   "trips": 9341,
+   "avg_duration_min": 16.16
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 7,
+   "trips": 20197,
+   "avg_duration_min": 15.82
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 8,
+   "trips": 28131,
+   "avg_duration_min": 15.75
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 9,
+   "trips": 27039,
+   "avg_duration_min": 15.55
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 10,
+   "trips": 25823,
+   "avg_duration_min": 16.13
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 11,
+   "trips": 26511,
+   "avg_duration_min": 16.42
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 12,
+   "trips": 28625,
+   "avg_duration_min": 16.17
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 13,
+   "trips": 29973,
+   "avg_duration_min": 16.48
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 14,
+   "trips": 32958,
+   "avg_duration_min": 17.17
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 15,
+   "trips": 35111,
+   "avg_duration_min": 17.59
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 16,
+   "trips": 35140,
+   "avg_duration_min": 17.21
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 17,
+   "trips": 42547,
+   "avg_duration_min": 16.23
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 18,
+   "trips": 45234,
+   "avg_duration_min": 14.74
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 19,
+   "trips": 37302,
+   "avg_duration_min": 13.52
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 20,
+   "trips": 36308,
+   "avg_duration_min": 13.56
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 21,
+   "trips": 38792,
+   "avg_duration_min": 13.74
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 22,
+   "trips": 33739,
+   "avg_duration_min": 13.98
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 5,
+   "pickup_hour": 23,
+   "trips": 21473,
+   "avg_duration_min": 13.34
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 0,
+   "trips": 10761,
+   "avg_duration_min": 13.22
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 1,
+   "trips": 5372,
+   "avg_duration_min": 12.35
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 2,
+   "trips": 2952,
+   "avg_duration_min": 11.25
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 3,
+   "trips": 2019,
+   "avg_duration_min": 12.33
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 4,
+   "trips": 2030,
+   "avg_duration_min": 15.37
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 5,
+   "trips": 3859,
+   "avg_duration_min": 16.35
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 6,
+   "trips": 8434,
+   "avg_duration_min": 16.57
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 7,
+   "trips": 17896,
+   "avg_duration_min": 16.18
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 8,
+   "trips": 23082,
+   "avg_duration_min": 14.96
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 9,
+   "trips": 22366,
+   "avg_duration_min": 14.74
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 10,
+   "trips": 23517,
+   "avg_duration_min": 15.4
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 11,
+   "trips": 24842,
+   "avg_duration_min": 15.85
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 12,
+   "trips": 26980,
+   "avg_duration_min": 15.63
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 13,
+   "trips": 28730,
+   "avg_duration_min": 16.16
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 14,
+   "trips": 32530,
+   "avg_duration_min": 17.44
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 15,
+   "trips": 34639,
+   "avg_duration_min": 17.58
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 16,
+   "trips": 33159,
+   "avg_duration_min": 17.3
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 17,
+   "trips": 39066,
+   "avg_duration_min": 15.81
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 18,
+   "trips": 40782,
+   "avg_duration_min": 14.46
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 19,
+   "trips": 35195,
+   "avg_duration_min": 14.17
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 20,
+   "trips": 29750,
+   "avg_duration_min": 13.99
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 21,
+   "trips": 30545,
+   "avg_duration_min": 13.96
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 22,
+   "trips": 33147,
+   "avg_duration_min": 14.2
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 6,
+   "pickup_hour": 23,
+   "trips": 32216,
+   "avg_duration_min": 13.54
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 0,
+   "trips": 21396,
+   "avg_duration_min": 12.47
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 1,
+   "trips": 16480,
+   "avg_duration_min": 11.52
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 2,
+   "trips": 11442,
+   "avg_duration_min": 11.17
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 3,
+   "trips": 6845,
+   "avg_duration_min": 11.28
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 4,
+   "trips": 3539,
+   "avg_duration_min": 12.62
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 5,
+   "trips": 1758,
+   "avg_duration_min": 15.44
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 6,
+   "trips": 3079,
+   "avg_duration_min": 14.07
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 7,
+   "trips": 4731,
+   "avg_duration_min": 13.82
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 8,
+   "trips": 7764,
+   "avg_duration_min": 12.34
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 9,
+   "trips": 12515,
+   "avg_duration_min": 11.7
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 10,
+   "trips": 16817,
+   "avg_duration_min": 11.66
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 11,
+   "trips": 20399,
+   "avg_duration_min": 12.45
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 12,
+   "trips": 23112,
+   "avg_duration_min": 13.12
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 13,
+   "trips": 25693,
+   "avg_duration_min": 14.2
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 14,
+   "trips": 25820,
+   "avg_duration_min": 14.62
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 15,
+   "trips": 27677,
+   "avg_duration_min": 15.09
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 16,
+   "trips": 29506,
+   "avg_duration_min": 15.84
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 17,
+   "trips": 29176,
+   "avg_duration_min": 15.77
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 18,
+   "trips": 29661,
+   "avg_duration_min": 15.06
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 19,
+   "trips": 29116,
+   "avg_duration_min": 14.98
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 20,
+   "trips": 22681,
+   "avg_duration_min": 14.38
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 21,
+   "trips": 24461,
+   "avg_duration_min": 14.23
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 22,
+   "trips": 27498,
+   "avg_duration_min": 14.36
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_dow": 7,
+   "pickup_hour": 23,
+   "trips": 30081,
+   "avg_duration_min": 13.79
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 0,
+   "trips": 32577,
+   "avg_duration_min": 13.3
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 1,
+   "trips": 25556,
+   "avg_duration_min": 12.54
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 2,
+   "trips": 18620,
+   "avg_duration_min": 12.08
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 3,
+   "trips": 12038,
+   "avg_duration_min": 12.04
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 4,
+   "trips": 7074,
+   "avg_duration_min": 12.85
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 5,
+   "trips": 3049,
+   "avg_duration_min": 15.37
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 6,
+   "trips": 4030,
+   "avg_duration_min": 14.83
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 7,
+   "trips": 5350,
+   "avg_duration_min": 13.41
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 8,
+   "trips": 7644,
+   "avg_duration_min": 12.87
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 9,
+   "trips": 12722,
+   "avg_duration_min": 12.01
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 10,
+   "trips": 18612,
+   "avg_duration_min": 11.84
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 11,
+   "trips": 21481,
+   "avg_duration_min": 12.31
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 12,
+   "trips": 25273,
+   "avg_duration_min": 13.03
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 13,
+   "trips": 25964,
+   "avg_duration_min": 14.03
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 14,
+   "trips": 24919,
+   "avg_duration_min": 15.02
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 15,
+   "trips": 24071,
+   "avg_duration_min": 15.17
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 16,
+   "trips": 25390,
+   "avg_duration_min": 15.73
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 17,
+   "trips": 28690,
+   "avg_duration_min": 15.05
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 18,
+   "trips": 27888,
+   "avg_duration_min": 14.29
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 19,
+   "trips": 19581,
+   "avg_duration_min": 14.42
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 20,
+   "trips": 17146,
+   "avg_duration_min": 14.01
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 21,
+   "trips": 18049,
+   "avg_duration_min": 14.24
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 22,
+   "trips": 18285,
+   "avg_duration_min": 14.48
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 1,
+   "pickup_hour": 23,
+   "trips": 12605,
+   "avg_duration_min": 14.58
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 0,
+   "trips": 7201,
+   "avg_duration_min": 14.34
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 1,
+   "trips": 3058,
+   "avg_duration_min": 13.53
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 2,
+   "trips": 1838,
+   "avg_duration_min": 12.23
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 3,
+   "trips": 1298,
+   "avg_duration_min": 12.95
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 4,
+   "trips": 1754,
+   "avg_duration_min": 14.51
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 5,
+   "trips": 3148,
+   "avg_duration_min": 16.42
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 6,
+   "trips": 7128,
+   "avg_duration_min": 16.62
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 7,
+   "trips": 14571,
+   "avg_duration_min": 16.57
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 8,
+   "trips": 19597,
+   "avg_duration_min": 15.79
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 9,
+   "trips": 18837,
+   "avg_duration_min": 15.16
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 10,
+   "trips": 18267,
+   "avg_duration_min": 15.34
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 11,
+   "trips": 19103,
+   "avg_duration_min": 15.2
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 12,
+   "trips": 20409,
+   "avg_duration_min": 14.93
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 13,
+   "trips": 21433,
+   "avg_duration_min": 15.63
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 14,
+   "trips": 23234,
+   "avg_duration_min": 16.7
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 15,
+   "trips": 25166,
+   "avg_duration_min": 17.27
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 16,
+   "trips": 24031,
+   "avg_duration_min": 16.93
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 17,
+   "trips": 26767,
+   "avg_duration_min": 15.17
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 18,
+   "trips": 27010,
+   "avg_duration_min": 13.69
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 19,
+   "trips": 22504,
+   "avg_duration_min": 13.5
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 20,
+   "trips": 21795,
+   "avg_duration_min": 13.36
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 21,
+   "trips": 20150,
+   "avg_duration_min": 13.49
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 22,
+   "trips": 15219,
+   "avg_duration_min": 13.99
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 2,
+   "pickup_hour": 23,
+   "trips": 8844,
+   "avg_duration_min": 15.18
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 0,
+   "trips": 4857,
+   "avg_duration_min": 15.78
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 1,
+   "trips": 2116,
+   "avg_duration_min": 14.73
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 2,
+   "trips": 979,
+   "avg_duration_min": 13.63
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 3,
+   "trips": 750,
+   "avg_duration_min": 14.67
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 4,
+   "trips": 1071,
+   "avg_duration_min": 16.12
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 5,
+   "trips": 2942,
+   "avg_duration_min": 15.29
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 6,
+   "trips": 7569,
+   "avg_duration_min": 16.09
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 7,
+   "trips": 16466,
+   "avg_duration_min": 16.28
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 8,
+   "trips": 23773,
+   "avg_duration_min": 16.72
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 9,
+   "trips": 23068,
+   "avg_duration_min": 16.17
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 10,
+   "trips": 21654,
+   "avg_duration_min": 16.5
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 11,
+   "trips": 21323,
+   "avg_duration_min": 16.41
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 12,
+   "trips": 22702,
+   "avg_duration_min": 15.93
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 13,
+   "trips": 23520,
+   "avg_duration_min": 15.76
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 14,
+   "trips": 25804,
+   "avg_duration_min": 16.65
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 15,
+   "trips": 27344,
+   "avg_duration_min": 16.68
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 16,
+   "trips": 26539,
+   "avg_duration_min": 16.5
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 17,
+   "trips": 31545,
+   "avg_duration_min": 15.66
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 18,
+   "trips": 33802,
+   "avg_duration_min": 14.14
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 19,
+   "trips": 28145,
+   "avg_duration_min": 13.45
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 20,
+   "trips": 30912,
+   "avg_duration_min": 13.29
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 21,
+   "trips": 32252,
+   "avg_duration_min": 13.24
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 22,
+   "trips": 23357,
+   "avg_duration_min": 13.49
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 3,
+   "pickup_hour": 23,
+   "trips": 12179,
+   "avg_duration_min": 14.09
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 0,
+   "trips": 5050,
+   "avg_duration_min": 13.41
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 1,
+   "trips": 2173,
+   "avg_duration_min": 11.93
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 2,
+   "trips": 1172,
+   "avg_duration_min": 12.01
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 3,
+   "trips": 860,
+   "avg_duration_min": 13.44
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 4,
+   "trips": 1252,
+   "avg_duration_min": 16.53
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 5,
+   "trips": 3135,
+   "avg_duration_min": 16.56
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 6,
+   "trips": 8136,
+   "avg_duration_min": 15.99
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 7,
+   "trips": 18037,
+   "avg_duration_min": 15.67
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 8,
+   "trips": 24927,
+   "avg_duration_min": 16.0
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 9,
+   "trips": 23917,
+   "avg_duration_min": 15.86
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 10,
+   "trips": 22040,
+   "avg_duration_min": 16.41
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 11,
+   "trips": 22452,
+   "avg_duration_min": 16.63
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 12,
+   "trips": 23308,
+   "avg_duration_min": 16.54
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 13,
+   "trips": 24151,
+   "avg_duration_min": 16.56
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 14,
+   "trips": 26451,
+   "avg_duration_min": 17.46
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 15,
+   "trips": 28339,
+   "avg_duration_min": 17.13
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 16,
+   "trips": 27522,
+   "avg_duration_min": 17.08
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 17,
+   "trips": 32811,
+   "avg_duration_min": 15.95
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 18,
+   "trips": 35264,
+   "avg_duration_min": 14.74
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 19,
+   "trips": 30366,
+   "avg_duration_min": 13.86
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 20,
+   "trips": 31056,
+   "avg_duration_min": 13.61
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 21,
+   "trips": 34388,
+   "avg_duration_min": 13.56
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 22,
+   "trips": 29406,
+   "avg_duration_min": 13.58
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 4,
+   "pickup_hour": 23,
+   "trips": 15886,
+   "avg_duration_min": 13.58
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 0,
+   "trips": 6620,
+   "avg_duration_min": 13.19
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 1,
+   "trips": 2888,
+   "avg_duration_min": 11.79
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 2,
+   "trips": 1567,
+   "avg_duration_min": 11.64
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 3,
+   "trips": 1241,
+   "avg_duration_min": 12.42
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 4,
+   "trips": 1566,
+   "avg_duration_min": 16.41
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 5,
+   "trips": 3555,
+   "avg_duration_min": 16.33
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 6,
+   "trips": 8903,
+   "avg_duration_min": 16.33
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 7,
+   "trips": 18871,
+   "avg_duration_min": 16.0
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 8,
+   "trips": 25876,
+   "avg_duration_min": 16.33
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 9,
+   "trips": 24609,
+   "avg_duration_min": 15.8
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 10,
+   "trips": 22043,
+   "avg_duration_min": 16.24
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 11,
+   "trips": 22297,
+   "avg_duration_min": 16.82
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 12,
+   "trips": 24544,
+   "avg_duration_min": 16.6
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 13,
+   "trips": 24707,
+   "avg_duration_min": 17.16
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 14,
+   "trips": 27427,
+   "avg_duration_min": 17.88
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 15,
+   "trips": 29573,
+   "avg_duration_min": 18.03
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 16,
+   "trips": 28892,
+   "avg_duration_min": 17.49
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 17,
+   "trips": 34392,
+   "avg_duration_min": 16.7
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 18,
+   "trips": 38248,
+   "avg_duration_min": 15.12
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 19,
+   "trips": 34311,
+   "avg_duration_min": 14.28
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 20,
+   "trips": 34479,
+   "avg_duration_min": 13.91
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 21,
+   "trips": 36459,
+   "avg_duration_min": 14.06
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 22,
+   "trips": 33547,
+   "avg_duration_min": 14.13
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 5,
+   "pickup_hour": 23,
+   "trips": 23840,
+   "avg_duration_min": 13.72
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 0,
+   "trips": 13172,
+   "avg_duration_min": 13.06
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 1,
+   "trips": 6254,
+   "avg_duration_min": 12.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 2,
+   "trips": 3497,
+   "avg_duration_min": 11.34
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 3,
+   "trips": 2147,
+   "avg_duration_min": 11.97
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 4,
+   "trips": 2287,
+   "avg_duration_min": 14.6
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 5,
+   "trips": 3782,
+   "avg_duration_min": 15.97
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 6,
+   "trips": 8114,
+   "avg_duration_min": 16.44
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 7,
+   "trips": 15966,
+   "avg_duration_min": 15.96
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 8,
+   "trips": 20713,
+   "avg_duration_min": 15.28
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 9,
+   "trips": 20148,
+   "avg_duration_min": 14.92
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 10,
+   "trips": 20323,
+   "avg_duration_min": 15.58
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 11,
+   "trips": 21539,
+   "avg_duration_min": 16.05
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 12,
+   "trips": 24037,
+   "avg_duration_min": 16.32
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 13,
+   "trips": 25606,
+   "avg_duration_min": 16.53
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 14,
+   "trips": 29561,
+   "avg_duration_min": 18.28
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 15,
+   "trips": 31987,
+   "avg_duration_min": 18.47
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 16,
+   "trips": 30739,
+   "avg_duration_min": 18.0
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 17,
+   "trips": 34562,
+   "avg_duration_min": 16.25
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 18,
+   "trips": 38305,
+   "avg_duration_min": 15.39
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 19,
+   "trips": 36294,
+   "avg_duration_min": 15.01
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 20,
+   "trips": 33477,
+   "avg_duration_min": 14.73
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 21,
+   "trips": 32285,
+   "avg_duration_min": 14.81
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 22,
+   "trips": 34839,
+   "avg_duration_min": 14.92
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 6,
+   "pickup_hour": 23,
+   "trips": 35620,
+   "avg_duration_min": 14.43
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 0,
+   "trips": 29353,
+   "avg_duration_min": 12.98
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 1,
+   "trips": 22992,
+   "avg_duration_min": 11.98
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 2,
+   "trips": 16538,
+   "avg_duration_min": 11.7
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 3,
+   "trips": 10374,
+   "avg_duration_min": 11.62
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 4,
+   "trips": 5824,
+   "avg_duration_min": 12.75
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 5,
+   "trips": 2565,
+   "avg_duration_min": 15.22
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 6,
+   "trips": 3650,
+   "avg_duration_min": 13.33
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 7,
+   "trips": 5186,
+   "avg_duration_min": 13.12
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 8,
+   "trips": 8890,
+   "avg_duration_min": 12.02
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 9,
+   "trips": 14188,
+   "avg_duration_min": 11.77
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 10,
+   "trips": 18427,
+   "avg_duration_min": 11.91
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 11,
+   "trips": 21601,
+   "avg_duration_min": 12.59
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 12,
+   "trips": 24421,
+   "avg_duration_min": 13.35
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 13,
+   "trips": 26883,
+   "avg_duration_min": 14.07
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 14,
+   "trips": 26902,
+   "avg_duration_min": 15.07
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 15,
+   "trips": 29250,
+   "avg_duration_min": 15.3
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 16,
+   "trips": 31442,
+   "avg_duration_min": 15.46
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 17,
+   "trips": 32347,
+   "avg_duration_min": 15.5
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 18,
+   "trips": 37127,
+   "avg_duration_min": 15.37
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 19,
+   "trips": 39055,
+   "avg_duration_min": 15.64
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 20,
+   "trips": 32461,
+   "avg_duration_min": 15.73
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 21,
+   "trips": 31525,
+   "avg_duration_min": 15.77
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 22,
+   "trips": 36340,
+   "avg_duration_min": 15.03
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_dow": 7,
+   "pickup_hour": 23,
+   "trips": 36853,
+   "avg_duration_min": 14.44
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 0,
+   "trips": 44084,
+   "avg_duration_min": 13.42
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 1,
+   "trips": 34062,
+   "avg_duration_min": 14.86
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 2,
+   "trips": 19670,
+   "avg_duration_min": 12.36
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 3,
+   "trips": 18608,
+   "avg_duration_min": 12.39
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 4,
+   "trips": 12156,
+   "avg_duration_min": 13.29
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 5,
+   "trips": 6346,
+   "avg_duration_min": 15.23
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 6,
+   "trips": 6702,
+   "avg_duration_min": 15.24
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 7,
+   "trips": 8272,
+   "avg_duration_min": 14.55
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 8,
+   "trips": 11809,
+   "avg_duration_min": 13.46
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 9,
+   "trips": 17689,
+   "avg_duration_min": 12.89
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 10,
+   "trips": 23807,
+   "avg_duration_min": 12.85
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 11,
+   "trips": 27450,
+   "avg_duration_min": 13.54
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 12,
+   "trips": 30388,
+   "avg_duration_min": 14.74
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 13,
+   "trips": 31740,
+   "avg_duration_min": 15.56
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 14,
+   "trips": 32790,
+   "avg_duration_min": 16.81
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 15,
+   "trips": 31492,
+   "avg_duration_min": 17.56
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 16,
+   "trips": 32522,
+   "avg_duration_min": 16.93
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 17,
+   "trips": 33367,
+   "avg_duration_min": 16.37
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 18,
+   "trips": 33744,
+   "avg_duration_min": 15.1
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 19,
+   "trips": 31451,
+   "avg_duration_min": 14.8
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 20,
+   "trips": 28374,
+   "avg_duration_min": 14.8
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 21,
+   "trips": 25703,
+   "avg_duration_min": 14.77
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 22,
+   "trips": 20913,
+   "avg_duration_min": 15.2
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 1,
+   "pickup_hour": 23,
+   "trips": 14645,
+   "avg_duration_min": 15.44
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 0,
+   "trips": 8465,
+   "avg_duration_min": 15.73
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 1,
+   "trips": 4258,
+   "avg_duration_min": 16.18
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 2,
+   "trips": 2144,
+   "avg_duration_min": 15.12
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 3,
+   "trips": 1622,
+   "avg_duration_min": 15.87
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 4,
+   "trips": 2410,
+   "avg_duration_min": 16.6
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 5,
+   "trips": 4810,
+   "avg_duration_min": 16.74
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 6,
+   "trips": 11018,
+   "avg_duration_min": 18.22
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 7,
+   "trips": 21138,
+   "avg_duration_min": 17.04
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 8,
+   "trips": 28355,
+   "avg_duration_min": 16.79
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 9,
+   "trips": 26697,
+   "avg_duration_min": 16.79
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 10,
+   "trips": 25063,
+   "avg_duration_min": 17.34
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 11,
+   "trips": 25256,
+   "avg_duration_min": 17.46
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 12,
+   "trips": 26499,
+   "avg_duration_min": 17.5
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 13,
+   "trips": 28151,
+   "avg_duration_min": 17.61
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 14,
+   "trips": 30837,
+   "avg_duration_min": 19.09
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 15,
+   "trips": 32034,
+   "avg_duration_min": 19.43
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 16,
+   "trips": 31090,
+   "avg_duration_min": 19.06
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 17,
+   "trips": 35137,
+   "avg_duration_min": 16.33
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 18,
+   "trips": 36370,
+   "avg_duration_min": 14.06
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 19,
+   "trips": 30135,
+   "avg_duration_min": 13.67
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 20,
+   "trips": 29634,
+   "avg_duration_min": 13.48
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 21,
+   "trips": 31378,
+   "avg_duration_min": 13.34
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 22,
+   "trips": 25610,
+   "avg_duration_min": 14.4
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 2,
+   "pickup_hour": 23,
+   "trips": 15376,
+   "avg_duration_min": 15.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 0,
+   "trips": 6035,
+   "avg_duration_min": 15.43
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 1,
+   "trips": 2513,
+   "avg_duration_min": 14.05
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 2,
+   "trips": 1211,
+   "avg_duration_min": 12.97
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 3,
+   "trips": 990,
+   "avg_duration_min": 14.05
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 4,
+   "trips": 1308,
+   "avg_duration_min": 16.04
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 5,
+   "trips": 3129,
+   "avg_duration_min": 16.98
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 6,
+   "trips": 8103,
+   "avg_duration_min": 17.35
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 7,
+   "trips": 17439,
+   "avg_duration_min": 16.35
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 8,
+   "trips": 24822,
+   "avg_duration_min": 16.44
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 9,
+   "trips": 23993,
+   "avg_duration_min": 16.84
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 10,
+   "trips": 21961,
+   "avg_duration_min": 17.31
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 11,
+   "trips": 22027,
+   "avg_duration_min": 17.69
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 12,
+   "trips": 23249,
+   "avg_duration_min": 17.71
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 13,
+   "trips": 24197,
+   "avg_duration_min": 17.48
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 14,
+   "trips": 26234,
+   "avg_duration_min": 19.11
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 15,
+   "trips": 27150,
+   "avg_duration_min": 19.17
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 16,
+   "trips": 26795,
+   "avg_duration_min": 18.42
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 17,
+   "trips": 30456,
+   "avg_duration_min": 16.65
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 18,
+   "trips": 32892,
+   "avg_duration_min": 14.38
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 19,
+   "trips": 28989,
+   "avg_duration_min": 13.53
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 20,
+   "trips": 32236,
+   "avg_duration_min": 13.44
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 21,
+   "trips": 33520,
+   "avg_duration_min": 13.52
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 22,
+   "trips": 27352,
+   "avg_duration_min": 14.01
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 3,
+   "pickup_hour": 23,
+   "trips": 13308,
+   "avg_duration_min": 14.25
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 0,
+   "trips": 6009,
+   "avg_duration_min": 14.01
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 1,
+   "trips": 2834,
+   "avg_duration_min": 12.34
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 2,
+   "trips": 1398,
+   "avg_duration_min": 11.94
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 3,
+   "trips": 967,
+   "avg_duration_min": 13.12
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 4,
+   "trips": 1504,
+   "avg_duration_min": 15.92
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 5,
+   "trips": 3246,
+   "avg_duration_min": 16.78
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 6,
+   "trips": 8084,
+   "avg_duration_min": 16.71
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 7,
+   "trips": 17482,
+   "avg_duration_min": 16.19
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 8,
+   "trips": 24894,
+   "avg_duration_min": 16.33
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 9,
+   "trips": 24478,
+   "avg_duration_min": 16.4
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 10,
+   "trips": 22195,
+   "avg_duration_min": 17.27
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 11,
+   "trips": 22362,
+   "avg_duration_min": 17.76
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 12,
+   "trips": 24188,
+   "avg_duration_min": 18.11
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 13,
+   "trips": 26109,
+   "avg_duration_min": 17.85
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 14,
+   "trips": 27298,
+   "avg_duration_min": 18.84
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 15,
+   "trips": 29604,
+   "avg_duration_min": 19.2
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 16,
+   "trips": 30322,
+   "avg_duration_min": 18.79
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 17,
+   "trips": 34823,
+   "avg_duration_min": 17.11
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 18,
+   "trips": 37169,
+   "avg_duration_min": 14.98
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 19,
+   "trips": 32927,
+   "avg_duration_min": 13.66
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 20,
+   "trips": 37382,
+   "avg_duration_min": 13.38
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 21,
+   "trips": 37086,
+   "avg_duration_min": 13.51
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 22,
+   "trips": 32210,
+   "avg_duration_min": 13.98
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 4,
+   "pickup_hour": 23,
+   "trips": 17616,
+   "avg_duration_min": 14.01
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 0,
+   "trips": 8083,
+   "avg_duration_min": 14.11
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 1,
+   "trips": 3674,
+   "avg_duration_min": 13.37
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 2,
+   "trips": 1906,
+   "avg_duration_min": 12.24
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 3,
+   "trips": 1313,
+   "avg_duration_min": 12.93
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 4,
+   "trips": 1993,
+   "avg_duration_min": 16.03
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 5,
+   "trips": 4153,
+   "avg_duration_min": 17.51
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 6,
+   "trips": 8974,
+   "avg_duration_min": 17.4
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 7,
+   "trips": 18533,
+   "avg_duration_min": 16.53
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 8,
+   "trips": 25496,
+   "avg_duration_min": 16.34
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 9,
+   "trips": 24445,
+   "avg_duration_min": 16.69
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 10,
+   "trips": 22810,
+   "avg_duration_min": 17.56
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 11,
+   "trips": 23974,
+   "avg_duration_min": 18.0
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 12,
+   "trips": 25578,
+   "avg_duration_min": 18.17
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 13,
+   "trips": 26567,
+   "avg_duration_min": 18.35
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 14,
+   "trips": 28602,
+   "avg_duration_min": 19.74
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 15,
+   "trips": 30417,
+   "avg_duration_min": 20.13
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 16,
+   "trips": 30147,
+   "avg_duration_min": 19.3
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 17,
+   "trips": 35466,
+   "avg_duration_min": 17.52
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 18,
+   "trips": 38586,
+   "avg_duration_min": 15.25
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 19,
+   "trips": 37139,
+   "avg_duration_min": 14.09
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 20,
+   "trips": 42268,
+   "avg_duration_min": 13.68
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 21,
+   "trips": 44247,
+   "avg_duration_min": 14.04
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 22,
+   "trips": 38616,
+   "avg_duration_min": 14.34
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 5,
+   "pickup_hour": 23,
+   "trips": 26991,
+   "avg_duration_min": 14.08
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 0,
+   "trips": 14809,
+   "avg_duration_min": 13.68
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 1,
+   "trips": 7298,
+   "avg_duration_min": 13.13
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 2,
+   "trips": 4092,
+   "avg_duration_min": 13.08
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 3,
+   "trips": 2669,
+   "avg_duration_min": 12.49
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 4,
+   "trips": 3020,
+   "avg_duration_min": 15.5
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 5,
+   "trips": 4342,
+   "avg_duration_min": 17.1
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 6,
+   "trips": 8157,
+   "avg_duration_min": 17.69
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 7,
+   "trips": 15517,
+   "avg_duration_min": 16.99
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 8,
+   "trips": 20207,
+   "avg_duration_min": 15.44
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 9,
+   "trips": 19861,
+   "avg_duration_min": 15.78
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 10,
+   "trips": 20285,
+   "avg_duration_min": 16.5
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 11,
+   "trips": 22022,
+   "avg_duration_min": 16.57
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 12,
+   "trips": 23823,
+   "avg_duration_min": 16.73
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 13,
+   "trips": 25055,
+   "avg_duration_min": 16.72
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 14,
+   "trips": 27664,
+   "avg_duration_min": 18.59
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 15,
+   "trips": 29059,
+   "avg_duration_min": 19.97
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 16,
+   "trips": 27761,
+   "avg_duration_min": 18.96
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 17,
+   "trips": 31046,
+   "avg_duration_min": 16.76
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 18,
+   "trips": 34805,
+   "avg_duration_min": 14.93
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 19,
+   "trips": 34622,
+   "avg_duration_min": 14.42
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 20,
+   "trips": 34778,
+   "avg_duration_min": 14.13
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 21,
+   "trips": 31369,
+   "avg_duration_min": 14.5
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 22,
+   "trips": 31930,
+   "avg_duration_min": 15.05
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 6,
+   "pickup_hour": 23,
+   "trips": 32972,
+   "avg_duration_min": 14.46
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 0,
+   "trips": 37587,
+   "avg_duration_min": 13.57
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 1,
+   "trips": 27250,
+   "avg_duration_min": 12.48
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 2,
+   "trips": 17854,
+   "avg_duration_min": 11.99
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 3,
+   "trips": 11895,
+   "avg_duration_min": 12.2
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 4,
+   "trips": 7921,
+   "avg_duration_min": 13.39
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 5,
+   "trips": 4335,
+   "avg_duration_min": 15.04
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 6,
+   "trips": 5007,
+   "avg_duration_min": 14.22
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 7,
+   "trips": 7356,
+   "avg_duration_min": 13.82
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 8,
+   "trips": 11893,
+   "avg_duration_min": 12.77
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 9,
+   "trips": 17811,
+   "avg_duration_min": 12.59
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 10,
+   "trips": 22967,
+   "avg_duration_min": 12.97
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 11,
+   "trips": 27490,
+   "avg_duration_min": 13.53
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 12,
+   "trips": 30859,
+   "avg_duration_min": 14.48
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 13,
+   "trips": 33547,
+   "avg_duration_min": 15.04
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 14,
+   "trips": 34886,
+   "avg_duration_min": 16.08
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 15,
+   "trips": 36041,
+   "avg_duration_min": 16.8
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 16,
+   "trips": 39335,
+   "avg_duration_min": 16.83
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 17,
+   "trips": 44460,
+   "avg_duration_min": 16.34
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 18,
+   "trips": 51183,
+   "avg_duration_min": 15.79
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 19,
+   "trips": 53558,
+   "avg_duration_min": 15.35
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 20,
+   "trips": 47527,
+   "avg_duration_min": 14.57
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 21,
+   "trips": 45175,
+   "avg_duration_min": 14.56
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 22,
+   "trips": 49487,
+   "avg_duration_min": 15.08
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_dow": 7,
+   "pickup_hour": 23,
+   "trips": 50357,
+   "avg_duration_min": 14.59
+  }
+ ],
+ "top_pickup_zones": [
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Midtown Center",
+   "trips": 161277,
+   "avg_fare": 15.06,
+   "avg_distance_mi": 2.21,
+   "rank": 1
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Upper East Side South",
+   "trips": 157935,
+   "avg_fare": 12.18,
+   "avg_distance_mi": 1.68,
+   "rank": 2
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Upper East Side North",
+   "trips": 149686,
+   "avg_fare": 12.78,
+   "avg_distance_mi": 1.85,
+   "rank": 3
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Queens",
+   "pickup_zone": "JFK Airport",
+   "trips": 134760,
+   "avg_fare": 62.64,
+   "avg_distance_mi": 15.63,
+   "rank": 4
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Times Sq/Theatre District",
+   "trips": 118230,
+   "avg_fare": 17.45,
+   "avg_distance_mi": 2.83,
+   "rank": 5
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Penn Station/Madison Sq West",
+   "trips": 114087,
+   "avg_fare": 15.44,
+   "avg_distance_mi": 2.21,
+   "rank": 6
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Midtown East",
+   "trips": 112570,
+   "avg_fare": 14.72,
+   "avg_distance_mi": 2.2,
+   "rank": 7
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Lincoln Square East",
+   "trips": 105972,
+   "avg_fare": 13.63,
+   "avg_distance_mi": 2.1,
+   "rank": 8
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Upper West Side South",
+   "trips": 91849,
+   "avg_fare": 13.51,
+   "avg_distance_mi": 2.08,
+   "rank": 9
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Midtown North",
+   "trips": 91521,
+   "avg_fare": 15.32,
+   "avg_distance_mi": 2.3,
+   "rank": 10
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Union Sq",
+   "trips": 90296,
+   "avg_fare": 13.54,
+   "avg_distance_mi": 1.99,
+   "rank": 11
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Murray Hill",
+   "trips": 89603,
+   "avg_fare": 14.59,
+   "avg_distance_mi": 2.18,
+   "rank": 12
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Queens",
+   "pickup_zone": "LaGuardia Airport",
+   "trips": 86417,
+   "avg_fare": 52.16,
+   "avg_distance_mi": 9.62,
+   "rank": 13
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "East Chelsea",
+   "trips": 85693,
+   "avg_fare": 15.94,
+   "avg_distance_mi": 2.45,
+   "rank": 14
+  },
+  {
+   "trip_month": "2025-01",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Clinton East",
+   "trips": 79093,
+   "avg_fare": 14.77,
+   "avg_distance_mi": 2.39,
+   "rank": 15
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Midtown Center",
+   "trips": 152399,
+   "avg_fare": 16.23,
+   "avg_distance_mi": 2.22,
+   "rank": 1
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Upper East Side South",
+   "trips": 150622,
+   "avg_fare": 12.54,
+   "avg_distance_mi": 1.74,
+   "rank": 2
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Upper East Side North",
+   "trips": 140625,
+   "avg_fare": 13.16,
+   "avg_distance_mi": 1.92,
+   "rank": 3
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Queens",
+   "pickup_zone": "JFK Airport",
+   "trips": 115153,
+   "avg_fare": 62.55,
+   "avg_distance_mi": 15.61,
+   "rank": 4
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Midtown East",
+   "trips": 108079,
+   "avg_fare": 14.91,
+   "avg_distance_mi": 2.2,
+   "rank": 5
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Penn Station/Madison Sq West",
+   "trips": 107773,
+   "avg_fare": 15.59,
+   "avg_distance_mi": 2.2,
+   "rank": 6
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Times Sq/Theatre District",
+   "trips": 106857,
+   "avg_fare": 17.38,
+   "avg_distance_mi": 2.78,
+   "rank": 7
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Lincoln Square East",
+   "trips": 98770,
+   "avg_fare": 13.83,
+   "avg_distance_mi": 2.09,
+   "rank": 8
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Union Sq",
+   "trips": 95936,
+   "avg_fare": 14.08,
+   "avg_distance_mi": 2.02,
+   "rank": 9
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Murray Hill",
+   "trips": 90403,
+   "avg_fare": 14.68,
+   "avg_distance_mi": 2.15,
+   "rank": 10
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "East Chelsea",
+   "trips": 89844,
+   "avg_fare": 15.96,
+   "avg_distance_mi": 2.39,
+   "rank": 11
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Midtown North",
+   "trips": 89183,
+   "avg_fare": 15.4,
+   "avg_distance_mi": 2.27,
+   "rank": 12
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "East Village",
+   "trips": 88770,
+   "avg_fare": 14.88,
+   "avg_distance_mi": 2.29,
+   "rank": 13
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Upper West Side South",
+   "trips": 87676,
+   "avg_fare": 13.81,
+   "avg_distance_mi": 2.13,
+   "rank": 14
+  },
+  {
+   "trip_month": "2025-02",
+   "pickup_borough": "Queens",
+   "pickup_zone": "LaGuardia Airport",
+   "trips": 81983,
+   "avg_fare": 42.35,
+   "avg_distance_mi": 9.58,
+   "rank": 15
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Midtown Center",
+   "trips": 171822,
+   "avg_fare": 16.06,
+   "avg_distance_mi": 2.34,
+   "rank": 1
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Upper East Side South",
+   "trips": 162843,
+   "avg_fare": 13.04,
+   "avg_distance_mi": 1.83,
+   "rank": 2
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Queens",
+   "pickup_zone": "JFK Airport",
+   "trips": 148135,
+   "avg_fare": 63.47,
+   "avg_distance_mi": 15.75,
+   "rank": 3
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Upper East Side North",
+   "trips": 144845,
+   "avg_fare": 13.61,
+   "avg_distance_mi": 2.0,
+   "rank": 4
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Times Sq/Theatre District",
+   "trips": 127438,
+   "avg_fare": 18.58,
+   "avg_distance_mi": 3.0,
+   "rank": 5
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Penn Station/Madison Sq West",
+   "trips": 126399,
+   "avg_fare": 16.11,
+   "avg_distance_mi": 2.26,
+   "rank": 6
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Midtown East",
+   "trips": 122223,
+   "avg_fare": 15.56,
+   "avg_distance_mi": 2.3,
+   "rank": 7
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Lincoln Square East",
+   "trips": 110547,
+   "avg_fare": 14.4,
+   "avg_distance_mi": 2.21,
+   "rank": 8
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Union Sq",
+   "trips": 106914,
+   "avg_fare": 14.44,
+   "avg_distance_mi": 2.06,
+   "rank": 9
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Queens",
+   "pickup_zone": "LaGuardia Airport",
+   "trips": 104033,
+   "avg_fare": 43.21,
+   "avg_distance_mi": 9.63,
+   "rank": 10
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Murray Hill",
+   "trips": 103011,
+   "avg_fare": 15.27,
+   "avg_distance_mi": 2.25,
+   "rank": 11
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "East Village",
+   "trips": 101983,
+   "avg_fare": 15.36,
+   "avg_distance_mi": 2.38,
+   "rank": 12
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Midtown North",
+   "trips": 101156,
+   "avg_fare": 16.25,
+   "avg_distance_mi": 2.45,
+   "rank": 13
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "East Chelsea",
+   "trips": 99760,
+   "avg_fare": 16.69,
+   "avg_distance_mi": 2.47,
+   "rank": 14
+  },
+  {
+   "trip_month": "2025-03",
+   "pickup_borough": "Manhattan",
+   "pickup_zone": "Upper West Side South",
+   "trips": 97675,
+   "avg_fare": 14.44,
+   "avg_distance_mi": 2.24,
+   "rank": 15
+  }
+ ],
+ "payment_mix": [
+  {
+   "trip_month": "2025-01",
+   "payment_desc": "Cash",
+   "trips": 367853,
+   "share_pct": 11.31
+  },
+  {
+   "trip_month": "2025-01",
+   "payment_desc": "Credit card",
+   "trips": 2422808,
+   "share_pct": 74.51
+  },
+  {
+   "trip_month": "2025-01",
+   "payment_desc": "Dispute",
+   "trips": 35725,
+   "share_pct": 1.1
+  },
+  {
+   "trip_month": "2025-01",
+   "payment_desc": "Flex fare",
+   "trips": 413192,
+   "share_pct": 12.71
+  },
+  {
+   "trip_month": "2025-01",
+   "payment_desc": "No charge",
+   "trips": 12233,
+   "share_pct": 0.38
+  },
+  {
+   "trip_month": "2025-02",
+   "payment_desc": "Cash",
+   "trips": 318135,
+   "share_pct": 9.62
+  },
+  {
+   "trip_month": "2025-02",
+   "payment_desc": "Credit card",
+   "trips": 2312409,
+   "share_pct": 69.95
+  },
+  {
+   "trip_month": "2025-02",
+   "payment_desc": "Dispute",
+   "trips": 35217,
+   "share_pct": 1.07
+  },
+  {
+   "trip_month": "2025-02",
+   "payment_desc": "Flex fare",
+   "trips": 628353,
+   "share_pct": 19.01
+  },
+  {
+   "trip_month": "2025-02",
+   "payment_desc": "No charge",
+   "trips": 11533,
+   "share_pct": 0.35
+  },
+  {
+   "trip_month": "2025-03",
+   "payment_desc": "Cash",
+   "trips": 377744,
+   "share_pct": 9.87
+  },
+  {
+   "trip_month": "2025-03",
+   "payment_desc": "Credit card",
+   "trips": 2663113,
+   "share_pct": 69.6
+  },
+  {
+   "trip_month": "2025-03",
+   "payment_desc": "Dispute",
+   "trips": 44931,
+   "share_pct": 1.17
+  },
+  {
+   "trip_month": "2025-03",
+   "payment_desc": "Flex fare",
+   "trips": 726111,
+   "share_pct": 18.98
+  },
+  {
+   "trip_month": "2025-03",
+   "payment_desc": "No charge",
+   "trips": 14390,
+   "share_pct": 0.38
+  }
+ ],
+ "dq_results": [
+  {
+   "check": "gold_trips_match_silver",
+   "critical": true,
+   "detail": "silver=3251811 gold=3251811",
+   "month": "2025-01",
+   "passed": true,
+   "checked_at": "2026-12-24T20:27:54.994138"
+  },
+  {
+   "check": "quarantine_rate",
+   "critical": true,
+   "detail": "6.43% rejected (limit 10%)",
+   "month": "2025-01",
+   "passed": true,
+   "checked_at": "2026-12-24T20:27:54.994138"
+  },
+  {
+   "check": "required_not_null",
+   "critical": true,
+   "detail": "null counts: none",
+   "month": "2025-01",
+   "passed": true,
+   "checked_at": "2026-12-24T20:27:54.994138"
+  },
+  {
+   "check": "row_reconciliation",
+   "critical": true,
+   "detail": "bronze=3475226 silver=3251811 quarantine=223415 duplicates=0",
+   "month": "2025-01",
+   "passed": true,
+   "checked_at": "2026-12-24T20:27:54.994138"
+  },
+  {
+   "check": "trip_id_unique",
+   "critical": true,
+   "detail": "rows=3251811 distinct=3251811",
+   "month": "2025-01",
+   "passed": true,
+   "checked_at": "2026-12-24T20:27:54.994138"
+  },
+  {
+   "check": "unknown_pickup_zone_rate",
+   "critical": false,
+   "detail": "0.00%",
+   "month": "2025-01",
+   "passed": true,
+   "checked_at": "2026-12-24T20:27:54.994138"
+  },
+  {
+   "check": "value_ranges",
+   "critical": true,
+   "detail": "0 rows out of range",
+   "month": "2025-01",
+   "passed": true,
+   "checked_at": "2026-12-24T20:27:54.994138"
+  },
+  {
+   "check": "gold_trips_match_silver",
+   "critical": true,
+   "detail": "silver=3305647 gold=3305647",
+   "month": "2025-02",
+   "passed": true,
+   "checked_at": "2026-12-24T20:30:58.224164"
+  },
+  {
+   "check": "quarantine_rate",
+   "critical": true,
+   "detail": "7.60% rejected (limit 10%)",
+   "month": "2025-02",
+   "passed": true,
+   "checked_at": "2026-12-24T20:30:58.224164"
+  },
+  {
+   "check": "required_not_null",
+   "critical": true,
+   "detail": "null counts: none",
+   "month": "2025-02",
+   "passed": true,
+   "checked_at": "2026-12-24T20:30:58.224164"
+  },
+  {
+   "check": "row_reconciliation",
+   "critical": true,
+   "detail": "bronze=3577543 silver=3305647 quarantine=271896 duplicates=0",
+   "month": "2025-02",
+   "passed": true,
+   "checked_at": "2026-12-24T20:30:58.224164"
+  },
+  {
+   "check": "trip_id_unique",
+   "critical": true,
+   "detail": "rows=3305647 distinct=3305647",
+   "month": "2025-02",
+   "passed": true,
+   "checked_at": "2026-12-24T20:30:58.224164"
+  },
+  {
+   "check": "unknown_pickup_zone_rate",
+   "critical": false,
+   "detail": "0.00%",
+   "month": "2025-02",
+   "passed": true,
+   "checked_at": "2026-12-24T20:30:58.224164"
+  },
+  {
+   "check": "value_ranges",
+   "critical": true,
+   "detail": "0 rows out of range",
+   "month": "2025-02",
+   "passed": true,
+   "checked_at": "2026-12-24T20:30:58.224164"
+  },
+  {
+   "check": "gold_trips_match_silver",
+   "critical": true,
+   "detail": "silver=3826289 gold=3826289",
+   "month": "2025-03",
+   "passed": true,
+   "checked_at": "2026-12-24T20:34:21.727170"
+  },
+  {
+   "check": "quarantine_rate",
+   "critical": true,
+   "detail": "7.69% rejected (limit 10%)",
+   "month": "2025-03",
+   "passed": true,
+   "checked_at": "2026-12-24T20:34:21.727170"
+  },
+  {
+   "check": "required_not_null",
+   "critical": true,
+   "detail": "null counts: none",
+   "month": "2025-03",
+   "passed": true,
+   "checked_at": "2026-12-24T20:34:21.727170"
+  },
+  {
+   "check": "row_reconciliation",
+   "critical": true,
+   "detail": "bronze=4145257 silver=3826289 quarantine=318968 duplicates=0",
+   "month": "2025-03",
+   "passed": true,
+   "checked_at": "2026-12-24T20:34:21.727170"
+  },
+  {
+   "check": "trip_id_unique",
+   "critical": true,
+   "detail": "rows=3826289 distinct=3826289",
+   "month": "2025-03",
+   "passed": true,
+   "checked_at": "2026-12-24T20:34:21.727170"
+  },
+  {
+   "check": "unknown_pickup_zone_rate",
+   "critical": false,
+   "detail": "0.00%",
+   "month": "2025-03",
+   "passed": true,
+   "checked_at": "2026-12-24T20:34:21.727170"
+  },
+  {
+   "check": "value_ranges",
+   "critical": true,
+   "detail": "0 rows out of range",
+   "month": "2025-03",
+   "passed": true,
+   "checked_at": "2026-12-24T20:34:21.727170"
+  }
+ ]
+}

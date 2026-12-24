@@ -130,6 +130,60 @@ export const caseStudies: CaseStudy[] = [
   },
 ]
 
+// Personal project on public NYC TLC data. Facts come from its public repo and pipeline run,
+// not from client work. Keep it labelled as a personal project.
+export type PersonalProject = {
+  id: string
+  name: string
+  tag: string
+  summary: string
+  highlight: { value: string; label: string }
+  architecture: { label: string; sub?: string }[]
+  points: { lead: string; text: string }[]
+  stack: string[]
+  repoUrl: string
+  liveUrl: string
+}
+
+export const personalProjects: PersonalProject[] = [
+  {
+    id: 'nyc-taxi-lakehouse',
+    name: 'NYC Taxi Lakehouse',
+    tag: 'Personal project · public data · PySpark + Delta Lake',
+    summary:
+      'A medallion lakehouse pipeline on the public NYC yellow taxi trip records, with data quality checks on every run and a live dashboard built from the gold tables.',
+    highlight: { value: '11.2M', label: 'Raw trip rows processed, every row reconciled' },
+    architecture: [
+      { label: 'NYC TLC Parquet', sub: 'Monthly source files' },
+      { label: 'Bronze', sub: 'Schema pinned + lineage' },
+      { label: 'Silver', sub: 'Validate, dedupe, MERGE' },
+      { label: 'Gold + checks', sub: 'Aggregates, 7 DQ checks' },
+      { label: 'Live dashboard', sub: 'Monthly refresh' },
+    ],
+    points: [
+      {
+        lead: 'Idempotent loads',
+        text: 'Month-scoped replaceWhere writes and a MERGE upsert on a hashed trip key, so re-running any month never creates duplicates.',
+      },
+      {
+        lead: 'Schema drift',
+        text: 'Bronze pins every month to one schema, handling type changes between files and new 2025 columns such as the congestion pricing fee.',
+      },
+      {
+        lead: 'Data quality',
+        text: 'Bad rows go to a quarantine table with a reason, and a reconciliation check proves every raw row is accounted for. Critical failures stop the run.',
+      },
+      {
+        lead: 'Tested and scheduled',
+        text: 'Unit and Delta end-to-end tests in GitHub Actions CI, plus a monthly scheduled run on real data that refreshes the dashboard.',
+      },
+    ],
+    stack: ['PySpark', 'Delta Lake', 'Medallion architecture', 'pytest', 'GitHub Actions', 'Chart.js'],
+    repoUrl: 'https://github.com/Blazeyyy/nyc-taxi-lakehouse',
+    liveUrl: '/projects/nyc-taxi-lakehouse/',
+  },
+]
+
 export const experience = {
   role: 'Data Engineer',
   company: 'LTIMindtree',
