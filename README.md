@@ -43,14 +43,14 @@ request gets a deploy preview. Without `netlify.toml`, Netlify serves the raw so
 
 ## Confidentiality
 
-The airline client is described only as "a leading German airline". Keep client names, internal project
-names, airline codes and revenue figures off the site and out of the resume PDF.
+The airline client is described only as "a leading German airline group". Keep client names, internal project
+names, airline codes and revenue figures off the site text. The resume PDF in `public/` is Adith's own file, used as is.
 
 ## QA checklist
 
 - [x] `npm run build` passes with strict TypeScript, no warnings
 - [x] All six nav links scroll to their section (desktop and mobile menu)
-- [x] Resume buttons (nav, hero, contact) serve the PDF (client details kept confidential)
+- [x] Resume buttons (nav, hero, contact) serve Adith's resume PDF as is
 - [x] LinkedIn and email links point to the resume's values; no GitHub link since the resume has none
 - [x] No horizontal overflow at 1440px, 820px and 390px widths
 - [x] No console errors or failed requests (fonts are self-hosted)
