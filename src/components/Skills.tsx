@@ -9,7 +9,7 @@ export function SkillsSection() {
       id="skills"
       eyebrow="Technical skills"
       title="The stack I work with"
-      intro="Grouped as they appear on my resume. Nothing here is listed without hands-on use."
+      intro="Tools I use in production work, grouped by area."
     >
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {skillGroups.map((g, i) => (

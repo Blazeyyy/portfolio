@@ -24,7 +24,7 @@ export function Hero() {
         <div>
           <motion.p {...fade(0)} className="flex items-center gap-2 font-mono text-xs text-teal">
             <span className="h-1.5 w-1.5 rounded-full bg-teal" aria-hidden="true" />
-            Data Engineer · LTIMindtree
+            Data Engineer · {profile.company}
           </motion.p>
 
           <motion.h1
@@ -58,10 +58,10 @@ export function Hero() {
               <Download size={16} aria-hidden="true" /> View Resume
             </a>
             <a
-              href="#projects"
+              href="#work"
               className="inline-flex items-center gap-2 rounded-xl border border-line bg-panel px-5 py-3 text-sm font-medium transition-colors hover:border-teal/50"
             >
-              Explore Projects <ArrowDown size={16} aria-hidden="true" />
+              See my work <ArrowDown size={16} aria-hidden="true" />
             </a>
             <a
               href={profile.linkedin}

@@ -3,9 +3,9 @@ import { Award, GraduationCap } from 'lucide-react'
 import { certifications, education } from '../data/content'
 import { Section } from './Section'
 
-export function EducationSection() {
+export function CredentialsSection() {
   return (
-    <Section id="education" eyebrow="Education & certifications" title="Foundations and credentials">
+    <Section id="credentials" eyebrow="Credentials" title="Education and certifications">
       <div className="grid gap-5 md:grid-cols-2">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -29,15 +29,19 @@ export function EducationSection() {
         >
           <Award className="h-6 w-6 text-indigo" aria-hidden="true" />
           <h3 className="mt-4 font-display text-xl font-semibold">Certifications & training</h3>
-          <ul className="mt-4 space-y-3">
+          <ul className="mt-4 space-y-4">
             {certifications.map((c) => (
               <li key={c.name} className="flex items-start justify-between gap-3 text-sm">
                 <span>
                   {c.name}
                   <span className="block text-xs text-muted">{c.issuer}</span>
                 </span>
-                <span className="shrink-0 rounded-md border border-line bg-panel-2 px-2 py-0.5 font-mono text-[10px] text-muted">
-                  {c.kind}
+                <span
+                  className={`shrink-0 rounded-md border px-2 py-0.5 font-mono text-[10px] ${
+                    c.status === 'In progress' ? 'border-teal/40 text-teal' : 'border-line bg-panel-2 text-muted'
+                  }`}
+                >
+                  {c.status}
                 </span>
               </li>
             ))}

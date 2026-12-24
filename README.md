@@ -21,11 +21,12 @@ public/
   favicon.svg, robots.txt, sitemap.xml
 src/
   data/content.ts        # every fact on the site (edit here)
-  components/            # Nav, Hero, PipelineVisual, Experience, Projects, Skills,
-                         # Expertise, Education, Contact, Section, BrandIcons
+  components/            # Nav, Hero, PipelineVisual, Work (case studies), Experience (with awards),
+                         # Skills, Education (credentials), Contact, Section, BrandIcons
   lib/icons.tsx          # icon-name -> lucide icon map
   index.css              # theme tokens + pipeline animations
-vercel.json              # Vite framework preset, asset caching
+netlify.toml             # Netlify build settings (npm run build -> dist), asset caching
+vercel.json              # Same settings if you ever deploy on Vercel
 ```
 
 ## Common edits
@@ -34,22 +35,16 @@ vercel.json              # Vite framework preset, asset caching
 - **Update the resume:** replace the PDF in `public/` using the same file name.
 - **Change the domain:** update `canonical`, `og:url` and the sitemap/robots URLs (currently `https://adithportfolio.netlify.app/`).
 
-## Deploy to Vercel
+## Deploy (Netlify)
 
-**Dashboard**
+The site is hosted on Netlify at https://adithportfolio.netlify.app/. `netlify.toml` tells Netlify to run
+`npm run build` and publish `dist/` with Node 22. Every push to `main` redeploys the site, and every pull
+request gets a deploy preview. Without `netlify.toml`, Netlify serves the raw source and the page is blank.
 
-1. Push this folder to a GitHub repository.
-2. On vercel.com choose **Add New → Project** and import the repository.
-3. Vercel detects Vite (`vercel.json` also sets it). Build command `npm run build`, output directory `dist`.
-4. Click **Deploy**. Add a custom domain under **Settings → Domains** if you want one.
+## Confidentiality
 
-**CLI**
-
-```bash
-npm i -g vercel
-vercel          # preview deployment
-vercel --prod   # production deployment
-```
+The airline client is described only as "a leading German airline". Keep client names, internal project
+names, airline codes and revenue figures off the site and out of the resume PDF.
 
 ## QA checklist
 
