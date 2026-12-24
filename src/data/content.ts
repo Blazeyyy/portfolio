@@ -15,7 +15,7 @@ export const profile = {
   summary:
     'Data Engineer with 2+ years at LTIMindtree building, migrating and running production data pipelines on Microsoft Azure for enterprise clients German Airlines and Microsoft.',
   intro:
-    "Currently engineering on German Airlines' PELE revenue-management platform, which runs 20+ concurrent Spark jobs to price 1,000+ airline markets daily.",
+    "Currently engineering on a German airline's revenue-management platform, which runs 20+ concurrent Spark jobs to price 1,000+ airline markets daily.",
 }
 
 export const navItems = [
@@ -29,7 +29,7 @@ export const navItems = [
 
 export const heroStats = [
   { value: '2+', label: 'Years in production data engineering' },
-  { value: '1,000+', label: 'Airline markets priced daily on PELE' },
+  { value: '1,000+', label: 'Airline markets priced daily' },
   { value: '20+', label: 'Concurrent Spark jobs on the platform' },
   { value: '40+', label: 'Scheduled Spark pipelines supported' },
 ]
@@ -50,21 +50,21 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     client: 'German Airlines',
-    project: 'PELE (Price Elasticity Estimator)',
+    project: 'Airline Revenue Management Platform',
     role: 'Data Engineer',
     company: 'LTIMindtree',
     period: 'Mar 2026 – Present',
     context:
-      'Azure-based airline revenue-management platform that computes price-elasticity curves and Buy-Down Adjusted Fares (BDAF) for 1,000+ markets across LH, LX, OS and SN. The client case study credits the platform with a ~9% revenue uplift.',
+      'Azure-based airline revenue-management platform that computes price-elasticity curves and Buy-Down Adjusted Fares (BDAF) for 1,000+ markets.',
     stack: ['Spark (Scala/PySpark)', 'AKS', 'Azure Data Factory', 'ADLS Gen2', 'Cosmos DB', 'Azure DevOps', 'Azure Monitor'],
     bullets: [
       {
         lead: 'Operate at scale',
-        text: 'Maintain and support 40+ scheduled production and non-production Spark pipelines across the PELE and RSP landscape, including MID/FID, DP2 data provisioning, TopOnD, Segmentation, FID Ingestion, PAX Segmentation and Endprice Extraction.',
+        text: 'Maintain and support 40+ scheduled production and non-production Spark pipelines across the platform, covering data provisioning, ingestion, segmentation and fare extraction.',
       },
       {
         lead: 'Cloud migration',
-        text: 'Migrate the TopOnD and Segmentation modules to the ITA Airways tenant by reconfiguring spark-submit parameters, ADLS Gen2 containers and output paths, then validating end-to-end data flow in UAT.',
+        text: 'Migrate core platform modules to a new airline tenant by reconfiguring spark-submit parameters, ADLS Gen2 containers and output paths, then validating end-to-end data flow in UAT.',
       },
       {
         lead: 'Failure diagnosis',
@@ -72,7 +72,7 @@ export const experience: Experience[] = [
       },
       {
         lead: 'Root-cause analysis',
-        text: 'Performed code-level root-cause analysis of the Scala Segmentation writer job, tracing a recurring failure to the ADLS Gen2 temp-directory rename after successful compute and to its effect on downstream RSP jobs, narrowing the fix to the write/commit stage.',
+        text: 'Performed code-level root-cause analysis of a Scala writer job, tracing a recurring failure to the ADLS Gen2 temp-directory rename after successful compute and to its effect on downstream jobs, narrowing the fix to the write/commit stage.',
       },
       {
         lead: 'Spark tuning & recovery',
@@ -80,7 +80,7 @@ export const experience: Experience[] = [
       },
       {
         lead: 'Runbooks & handover',
-        text: 'Co-authored the PELE and PELE-RSP Operations Handbooks, covering component data flows, ADLS and Cosmos DB source-to-target mappings, schedules and failure-scenario playbooks; maintain the job-schedule and pipeline-status trackers used for team handover.',
+        text: 'Co-authored the platform Operations Handbooks, covering component data flows, ADLS and Cosmos DB source-to-target mappings, schedules and failure-scenario playbooks; maintain the job-schedule and pipeline-status trackers used for team handover.',
       },
       {
         lead: 'Incident ownership',
@@ -175,31 +175,31 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'pele',
-    name: 'PELE — Price Elasticity Estimator',
+    id: 'airline',
+    name: 'Airline Revenue Management Platform',
     client: 'German Airlines',
     tag: 'Revenue management · Spark on AKS',
     problem:
-      'Airlines need price-elasticity curves and Buy-Down Adjusted Fares (BDAF) for 1,000+ markets across LH, LX, OS and SN, produced reliably every day from a landscape of dependent Spark jobs.',
+      'Airlines need price-elasticity curves and Buy-Down Adjusted Fares (BDAF) for 1,000+ markets, produced reliably every day from a landscape of dependent Spark jobs.',
     architecture: [
       { label: 'Azure Data Factory', sub: 'Scheduling' },
       { label: 'Spark on AKS', sub: 'Scala / PySpark' },
       { label: 'ADLS Gen2 · Cosmos DB', sub: 'Source-to-target stores' },
-      { label: 'RSP jobs', sub: 'Downstream' },
+      { label: 'Downstream jobs', sub: 'Dependent pipelines' },
     ],
     stack: ['Spark (Scala/PySpark)', 'AKS', 'Azure Data Factory', 'ADLS Gen2', 'Cosmos DB', 'Azure DevOps', 'Azure Monitor', 'KQL'],
     contribution: [
-      'Maintain and support 40+ scheduled production and non-production Spark pipelines across the PELE and RSP landscape.',
-      'Migrated the TopOnD and Segmentation modules to the ITA Airways tenant and validated end-to-end data flow in UAT.',
-      'Co-authored the PELE and PELE-RSP Operations Handbooks and maintain the schedule and status trackers used for handover.',
+      'Maintain and support 40+ scheduled production and non-production Spark pipelines across the platform.',
+      'Migrated core platform modules to a new airline tenant and validated end-to-end data flow in UAT.',
+      'Co-authored the platform Operations Handbooks and maintain the schedule and status trackers used for handover.',
     ],
     challenges: [
-      'Recurring Segmentation writer failure traced to the ADLS Gen2 temp-directory rename after successful compute, affecting downstream RSP jobs.',
+      'Recurring writer-job failure traced to the ADLS Gen2 temp-directory rename after successful compute, affecting downstream jobs.',
       'Triaging schema errors, missing ADLS input partitions, executor out-of-memory and Cosmos DB RU throttling using kubectl and KQL.',
       'Recovering failed jobs while preserving downstream data dependencies.',
     ],
     outcome:
-      'The platform runs 20+ concurrent Spark jobs to price 1,000+ markets daily; the client case study credits it with a ~9% revenue uplift. Adith contributes to operations, migration and root-cause analysis on the platform.',
+      'The platform runs 20+ concurrent Spark jobs to price 1,000+ markets daily. Adith contributes to operations, migration and root-cause analysis on the platform.',
   },
   {
     id: 'mslearn',
@@ -254,31 +254,31 @@ export const expertise: Expertise[] = [
     title: 'Distributed processing',
     icon: 'cpu',
     text: 'Apache Spark workloads run as containers on Azure Kubernetes Service.',
-    evidence: 'German Airlines PELE: 40+ scheduled Spark pipelines on AKS.',
+    evidence: 'German Airlines platform: 40+ scheduled Spark pipelines on AKS.',
   },
   {
     title: 'Cloud data platforms',
     icon: 'cloud',
     text: 'ADLS Gen2, Synapse, Microsoft Fabric, Cosmos DB and cloud data migration across tenants.',
-    evidence: 'PELE: migration of TopOnD and Segmentation to the ITA Airways tenant.',
+    evidence: 'Migration of core platform modules to a new airline tenant.',
   },
   {
     title: 'Data quality and reliability',
     icon: 'shield',
     text: 'Null, duplicate, schema and reconciliation checks; incident follow-through and runbooks.',
-    evidence: 'Microsoft Learn validation rules; PELE Operations Handbooks.',
+    evidence: 'Microsoft Learn validation rules; platform Operations Handbooks.',
   },
   {
     title: 'Performance optimization',
     icon: 'gauge',
     text: 'Driver and executor resource tuning and spark-submit configuration for long-running workloads.',
-    evidence: 'German Airlines PELE; Synapse SQL optimization on Microsoft Learn.',
+    evidence: 'German Airlines platform; Synapse SQL optimization on Microsoft Learn.',
   },
   {
     title: 'Data orchestration',
     icon: 'calendar',
     text: 'Scheduled pipelines orchestrated with Azure Data Factory, with dependencies preserved on recovery.',
-    evidence: 'PELE job schedules and downstream dependency handling.',
+    evidence: 'Platform job schedules and downstream dependency handling.',
   },
 ]
 
